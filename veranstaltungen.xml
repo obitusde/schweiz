@@ -5,23 +5,15 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[Bern] [Familie] Cantonale Berne Jura - bis 31.01.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/atelier</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/atelier</guid>
-      <description><![CDATA[Atelier für Kinder im Rahmen der Cantonale Berne Jura 2026. Kunstmuseum Bern, Bern.]]></description>
-      <category>Familie</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Thun] [Ausstellung] In naher Ferne - bis 29.11.</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cecile-wick-in-naher-ferne</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cecile-wick-in-naher-ferne</guid>
-      <description><![CDATA[Fotografie-Ausstellung von Cécile Wick. Kunstmuseum Thun, Thun.]]></description>
+      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
+      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -29,7 +21,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Führung] Mensch, Erde! – Das Klima im Wandel - bis 13.12.</title>
@@ -37,7 +29,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-mensch-erde-das-klima-im-wandel</guid>
       <description><![CDATA[Führungen zur Ausstellung im Naturhistorisches Museum Bern, Bern.]]></description>
       <category>Fuehrung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx. Modernismo tropical - bis 07.02.2027</title>
@@ -45,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Ausstellung im Zentrum Paul Klee, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Tierzeichnen am Abend - bis 16.12.</title>
@@ -53,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/tierzeichnen-am-abend</guid>
       <description><![CDATA[Tierzeichnen am Abend. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Wissen-Saft – Auf ein Glas mit … Tiger Igor - bis 13.12.</title>
@@ -61,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/wissen-saft-auf-ein-glas-mit-tiger-igor</guid>
       <description><![CDATA[Wissen-Saft – Auf ein Glas mit … Tiger Igor. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -69,7 +61,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Silizium: Von den Alpen ins Silicon Valley - bis 09.12.</title>
@@ -77,7 +69,15 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/silizium-von-den-alpen-ins-silicon-valley</guid>
       <description><![CDATA[Ausstellung zur Bedeutung von Silizium von den Alpen bis ins Silicon Valley. Naturhistorisches Museum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Bern] [Führung] Führungen hinter die Kulissen Eulen – Mystische Vögel der Dunkelheit - bis 10.04.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-hinter-die-kulissen</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-hinter-die-kulissen</guid>
+      <description><![CDATA[Blick hinter die Kulissen zur Sonderausstellung ueber Eulen und deren Mythen. Naturhistorisches Museum Bern, Bern.]]></description>
+      <category>Fuehrung</category>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Ausstellung] Ausstellung zum 100. Geburtstag von André Pirlot</title>
@@ -85,7 +85,47 @@
       <guid isPermaLink="false">https://www.vaud.ch/de/tourismus/veranstaltungen/ausstellung-andre-pirlot</guid>
       <description><![CDATA[Temporäre Ausstellung zum 100. Geburtstag von André Pirlot, Morges.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 29 Nov 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 30 Nov 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Familie] Weihnachtsanimationen 2026 - bis 09.01.2027</title>
+      <link>https://www.morges.ch/agenda/programme-des-animations-de-noel-2026-214080</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/programme-des-animations-de-noel-2026-214080</guid>
+      <description><![CDATA[Festliches Programm und Animationen zur Weihnachtszeit in Morges.]]></description>
+      <category>Familie</category>
+      <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] Gemeinsamer Workshop - am Fr 04.12.</title>
+      <link>https://www.morges.ch/agenda/atelier-part-age-213664</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/atelier-part-age-213664</guid>
+      <description><![CDATA[Kreativer und geselliger Workshop in Morges.]]></description>
+      <category>Sonstiges</category>
+      <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Konzert] Konzert mit französischen Covers – SUNIVIBE Le Jukebox Live - am Sa 05.12.</title>
+      <link>https://www.morges.ch/agenda/concert-reprises-francaises-a-choix--sunivibe-le-jukebox-live-214360</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/concert-reprises-francaises-a-choix--sunivibe-le-jukebox-live-214360</guid>
+      <description><![CDATA[Live-Konzert mit bekannten französischen Coversongs von SUNIVIBE in Morges.]]></description>
+      <category>Konzert</category>
+      <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Familie] Reime und Geschichten für Kinder auf Portugiesisch - am Sa 05.12.</title>
+      <link>https://www.morges.ch/agenda/comptines-et-histoires-pour-enfants-en-portugais-212015</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/comptines-et-histoires-pour-enfants-en-portugais-212015</guid>
+      <description><![CDATA[Geschichten und Reime auf Portugiesisch für Kinder in Morges.]]></description>
+      <category>Familie</category>
+      <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Sport] Samstag in der Pati! - am Sa 05.12.</title>
+      <link>https://www.morges.ch/agenda/samedi-a-la-pati--208404</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/samedi-a-la-pati--208404</guid>
+      <description><![CDATA[Sportlicher Event am 5. Dezember 2026. Morges]]></description>
+      <category>Sport</category>
+      <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Markt] Weihnachtsmarkt von Morges - bis 20.12.</title>
@@ -104,30 +144,6 @@
       <pubDate>Sun, 29 Nov 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
-      <title>[Morges] [Konzert] Adventskonzert der Ahrend-Orgeln - am So 29.11.</title>
-      <link>https://www.morges.ch/agenda/concert-de-l-avent-des-orgues-ahrend-214196</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/concert-de-l-avent-des-orgues-ahrend-214196</guid>
-      <description><![CDATA[Adventskonzert mit den Ahrend-Orgeln, Morges.]]></description>
-      <category>Konzert</category>
-      <pubDate>Sat, 28 Nov 2026 03:03:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Konzert] Konzert für junges Publikum: Gugus wartet auf den Winter - am So 29.11.</title>
-      <link>https://www.morges.ch/agenda/concert-jeune-public--gugus-attend-l-hiver-214027</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/concert-jeune-public--gugus-attend-l-hiver-214027</guid>
-      <description><![CDATA[Musikalisches Erlebnis für junges Publikum: Gugus wartet auf den Winter, Morges.]]></description>
-      <category>Konzert</category>
-      <pubDate>Sat, 28 Nov 2026 03:03:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Theater] Alain Roche im Théâtre de Beausobre - am So 29.11.</title>
-      <link>https://www.morges.ch/agenda/theatre-de-beausobre--alain-roche-213443</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--alain-roche-213443</guid>
-      <description><![CDATA[Musikalische Darbietung von Alain Roche, Théâtre de Beausobre, Morges.]]></description>
-      <category>Theater</category>
-      <pubDate>Sat, 28 Nov 2026 03:03:00 GMT</pubDate>
-    </item>
-    <item>
       <title>[Lausanne] [Konzert] Konzert – Les Inouïes de l’HEMU</title>
       <link>https://plateforme10.ch/events/concert-les-inouies-de-lhemu-7/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/concert-les-inouies-de-lhemu-7/</guid>
@@ -142,22 +158,6 @@
       <description><![CDATA[Kreativer Workshop für Kinder zum 10-jährigen Jubiläum der Fondation Culture du Bâti. Plateforme 10, Lausanne]]></description>
       <category>Familie</category>
       <pubDate>Sat, 28 Nov 2026 01:00:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Vortrag] Verbindungsworkshop: Öko-Anxietät überwinden und gemeinsam voranschreiten - am So 29.11.</title>
-      <link>https://www.morges.ch/agenda/atelier-de-travail-qui-relie--pour-depasser-notre-eco-anxiete-et-avancer-ensemble-214246</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/atelier-de-travail-qui-relie--pour-depasser-notre-eco-anxiete-et-avancer-ensemble-214246</guid>
-      <description><![CDATA[Workshop zur Bewältigung von Öko-Anxietät und für gemeinsames Handeln, Morges.]]></description>
-      <category>Vortrag</category>
-      <pubDate>Fri, 27 Nov 2026 03:03:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Theater] Die Witwe - bis 29.11.</title>
-      <link>https://www.morges.ch/agenda/theatre-de-beausobre--la-veuve-213442</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--la-veuve-213442</guid>
-      <description><![CDATA[Theateraufführung im Théâtre de Beausobre, Morges.]]></description>
-      <category>Theater</category>
-      <pubDate>Sun, 22 Nov 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Markt] Kleines Weihnachten der Buchhandlungen und Boutiquen von Plateforme 10 - am Sa 05.12.</title>
@@ -280,14 +280,6 @@
       <pubDate>Thu, 15 Oct 2026 00:00:32 GMT</pubDate>
     </item>
     <item>
-      <title>[Morges] [Ausstellung] Ausstellung André Pirlot - bis 29.11.</title>
-      <link>https://www.morges.ch/agenda/espace-81--exposition-andre-pirlot-213190</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/espace-81--exposition-andre-pirlot-213190</guid>
-      <description><![CDATA[Werke von André Pirlot in Espace 81, Morges.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Wed, 14 Oct 2026 02:03:01 GMT</pubDate>
-    </item>
-    <item>
       <title>[Lausanne] [Führung] Führung – Tierisches Modell. 200 Jahre Fotografie</title>
       <link>https://plateforme10.ch/events/visite-commentee-modele-animal-200-ans-de-photographie/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-modele-animal-200-ans-de-photographie/</guid>
@@ -320,11 +312,11 @@
       <pubDate>Sat, 26 Sep 2026 02:03:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Lesung] Begegnung – Ella Maillart: Gezeichnete Geschichte</title>
+      <title>[Lausanne] [Führung] Begegnung – Ella Maillart. Gezeichnete Geschichte</title>
       <link>https://plateforme10.ch/events/rencontre-ella-maillart-recit-dessine/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/rencontre-ella-maillart-recit-dessine/</guid>
-      <description><![CDATA[Treffen mit der Comic-Autorin Dora Formica zur Biografie über Ella Maillart. Plateforme 10, Lausanne]]></description>
-      <category>Lesung</category>
+      <description><![CDATA[Treffen mit Dora Formica zur Entstehung einer Graphic Novel über Ella Maillart. Plateforme 10, Lausanne]]></description>
+      <category>Fuehrung</category>
       <pubDate>Thu, 24 Sep 2026 09:55:48 GMT</pubDate>
     </item>
     <item>
@@ -411,65 +403,65 @@
       <title>[Lausanne] [Lesung] Gedichtlesung von Ted Joans durch Jake Lamar</title>
       <link>https://plateforme10.ch/events/lecture-de-poemes-de-ted-joans-par-jake-lamar/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/lecture-de-poemes-de-ted-joans-par-jake-lamar/</guid>
-      <description><![CDATA[Jake Lamar interpretiert die subversive und orale Poesie von Ted Joans. Plateforme 10, Lausanne]]></description>
+      <description><![CDATA[Jake Lamar haucht der subversiven Poesie von Ted Joans neues Leben ein. Plateforme 10, Lausanne]]></description>
       <category>Lesung</category>
       <pubDate>Fri, 28 Aug 2026 00:00:39 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] Hörsitzung – Ted Joans &amp; New Black Poetry</title>
+      <title>[Lausanne] Hörsitzung: Ted Joans &amp; New Black Poetry</title>
       <link>https://plateforme10.ch/events/ted-joans-new-black-poetry-ted-joans-black-flower/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/ted-joans-new-black-poetry-ted-joans-black-flower/</guid>
-      <description><![CDATA[Eine Hörsession erkundet den Dialog zwischen der Poesie von Ted Joans und dem Jazz im Afro-amerikanischen Kontext. Plateforme 10, Lausanne]]></description>
+      <description><![CDATA[Eine Hörsitzung erkundet den Dialog zwischen der Poesie von Ted Joans und dem Jazz. Plateforme 10, Lausanne]]></description>
       <category>Sonstiges</category>
       <pubDate>Fri, 28 Aug 2026 00:00:39 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Workshop für Erwachsene – Ted Joans</title>
+      <title>[Lausanne] Workshop für Erwachsene – Ted Joans</title>
       <link>https://plateforme10.ch/events/atelier-pour-adultes-ted-joans-black-flower/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/atelier-pour-adultes-ted-joans-black-flower/</guid>
       <description><![CDATA[Kreativer Schreibworkshop inspiriert von Ted Joans, gefolgt von einer Lesung mit Jake Lamar. Plateforme 10, Lausanne]]></description>
-      <category>Fuehrung</category>
+      <category>Sonstiges</category>
       <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Kino] Filmvorführung im Cinématographe – Ted Joans. Black Flower</title>
       <link>https://plateforme10.ch/events/projection-au-cinematographe-ted-joans-black-flower/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/projection-au-cinematographe-ted-joans-black-flower/</guid>
-      <description><![CDATA[Dokumentarfilm über Jazz, Politik und Dekolonisation im Rahmen des Festivals Jazz Onze+. Plateforme 10, Lausanne.]]></description>
+      <description><![CDATA[Projektion des Films über Jazz und Politik während des Kalten Krieges im Rahmen des Festivals Jazz Onze +. Lausanne]]></description>
       <category>Kino</category>
       <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Forschungs- und Kreativatelier – Ted Joans</title>
+      <title>[Lausanne] Forschungs- und Kreativwerkstatt – Ted Joans</title>
       <link>https://plateforme10.ch/events/atelier-de-recherche-creation-ted-joans-black-flower/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/atelier-de-recherche-creation-ted-joans-black-flower/</guid>
-      <description><![CDATA[Atelier zu Widerstandsstrategien Schwarzer Menschen inspiriert von Ted Joans. Universität Lausanne, Lausanne.]]></description>
-      <category>Fuehrung</category>
+      <description><![CDATA[Workshop zu schwarzen Erfahrungen und Widerstandsstrategien, begleitet von Forscherinnen der Universität Lausanne. Lausanne]]></description>
+      <category>Sonstiges</category>
       <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Familie] Atelier für alle – Surrealistische Masken</title>
+      <title>[Lausanne] [Familie] Atelier 0-100 Jahre – Surreale Masken</title>
       <link>https://plateforme10.ch/events/atelier-0-100-ans-masques-surrealistes/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/atelier-0-100-ans-masques-surrealistes/</guid>
-      <description><![CDATA[Erstellung von surrealistischen Masken aus Recyclingmaterialien. Plateforme 10, Lausanne.]]></description>
+      <description><![CDATA[Herstellung surrealer Masken aus Recyclingmaterialien für den Karneval. Plateforme 10, Lausanne]]></description>
       <category>Familie</category>
       <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Familie] Atelier für alle – Geriebenes Geschenk</title>
+      <title>[Lausanne] [Familie] Atelier 0-100 Jahre – Frottage-Geschenk</title>
       <link>https://plateforme10.ch/events/atelier-0-100-ans-cadeau-frotte/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/atelier-0-100-ans-cadeau-frotte/</guid>
-      <description><![CDATA[Herstellung eines Notizbuchs inspiriert von Frottagetechniken von Ted Joans. Plateforme 10, Lausanne.]]></description>
+      <description><![CDATA[Herstellung eines Notizbuchs für Weihnachten inspiriert durch Frottage-Techniken von Ted Joans. Plateforme 10, Lausanne]]></description>
       <category>Familie</category>
       <pubDate>Thu, 27 Aug 2026 00:02:03 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Führung: Ted Joans. Black Flower</title>
-      <link>https://plateforme10.ch/events/visite-commentee-ted-joans-black-flower/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-ted-joans-black-flower/</guid>
-      <description><![CDATA[Führung mit einer Kulturvermittlerin durch die Ausstellung Ted Joans. Black Flower im MCBA, Lausanne.]]></description>
+      <title>[Lausanne] [Führung] Führung – Ted Joans. Black Flower - am Mo 30.11.</title>
+      <link>https://plateforme10.ch/events/guided-tour-ted-joans-black-flower/</link>
+      <guid isPermaLink="false">https://plateforme10.ch/events/guided-tour-ted-joans-black-flower/</guid>
+      <description><![CDATA[Begleitete Tour durch die Ausstellung mit Analysen und Diskussionsmöglichkeiten für max. 25 Teilnehmer. Plateforme 10, Lausanne.]]></description>
       <category>Fuehrung</category>
-      <pubDate>Thu, 27 Aug 2026 00:02:00 GMT</pubDate>
+      <pubDate>Thu, 27 Aug 2026 00:02:01 GMT</pubDate>
     </item>
     <item>
       <title>[Genf] [Ausstellung] Pach’un Q’ijul (Verschlungene Zeiten – Deep Time)</title>
@@ -500,14 +492,6 @@
       <link>https://www.geneve.ch/actualites/exposition-froid-maison-tavel</link>
       <guid isPermaLink="false">https://www.geneve.ch/actualites/exposition-froid-maison-tavel</guid>
       <description><![CDATA[Eine Ausstellung widmet sich dem Winter und zeigt die Jahreszeit durch die Blicke von Künstlern. Maison Tavel, Genf]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Tue, 25 Aug 2026 14:34:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Genf] [Ausstellung] Marie Ducaté. Gleichzeitige - bis 29.11.</title>
-      <link>https://www.geneve.ch/actualites/exposition-marie-ducate-simultanes-musee-ariana</link>
-      <guid isPermaLink="false">https://www.geneve.ch/actualites/exposition-marie-ducate-simultanes-musee-ariana</guid>
-      <description><![CDATA[Rund 130 Werke im Dialog zwischen Keramik, Glas, Papier und Textil. Musée Ariana, Genf]]></description>
       <category>Ausstellung</category>
       <pubDate>Tue, 25 Aug 2026 14:34:43 GMT</pubDate>
     </item>
@@ -596,22 +580,6 @@
       <link>https://elysee.ch/expositions/modele-animal/</link>
       <guid isPermaLink="false">https://elysee.ch/expositions/modele-animal/</guid>
       <description><![CDATA[Ausstellung im Photo Elysée, Lausanne.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Sat, 22 Aug 2026 13:36:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Thun] [Ausstellung] Thun-Panorama: Das Rundbild von Marquard Wocher - bis 29.11.</title>
-      <link>https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/thun-panorama-das-rundbild-von-marquard-wocher-7878.html</link>
-      <guid isPermaLink="false">https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/thun-panorama-das-rundbild-von-marquard-wocher-7878.html</guid>
-      <description><![CDATA[Das faszinierende Rundbild von Marquard Wocher im Kunstmuseum Thun, Thun.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Sat, 22 Aug 2026 13:36:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Thun] [Ausstellung] Susanne Keller. Hinterkammer des Auges - bis 29.11.</title>
-      <link>https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/susanne-keller-hinterkammer-des-auges-7879.html</link>
-      <guid isPermaLink="false">https://www.museums.ch/de/museumsbesuch/museen/ausstellungen/susanne-keller-hinterkammer-des-auges-7879.html</guid>
-      <description><![CDATA[Werke von Susanne Keller im Kunstmuseum Thun, Thun.]]></description>
       <category>Ausstellung</category>
       <pubDate>Sat, 22 Aug 2026 13:36:23 GMT</pubDate>
     </item>
