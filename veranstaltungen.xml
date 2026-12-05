@@ -5,15 +5,23 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:59:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
+      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Mensch, Erde! – Das Klima im Wandel - bis 13.12.</title>
@@ -21,7 +29,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-mensch-erde-das-klima-im-wandel</guid>
       <description><![CDATA[Fuehrungen zur Ausstellung ueber den Klimawandel und Wandel der Erde. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx. Modernismo tropical - bis 07.02.2027</title>
@@ -29,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Ausstellung im Zentrum Paul Klee, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Tierzeichnen am Abend - bis 16.12.</title>
@@ -37,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/tierzeichnen-am-abend</guid>
       <description><![CDATA[Tierzeichnen am Abend. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Wissen-Saft – Auf ein Glas mit … Tiger Igor - bis 13.12.</title>
@@ -45,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/wissen-saft-auf-ein-glas-mit-tiger-igor</guid>
       <description><![CDATA[Wissen-Saft – Auf ein Glas mit … Tiger Igor. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -53,7 +61,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Silizium: Von den Alpen ins Silicon Valley - bis 09.12.</title>
@@ -61,7 +69,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/silizium-von-den-alpen-ins-silicon-valley</guid>
       <description><![CDATA[Ausstellung zur Bedeutung von Silizium von den Alpen bis ins Silicon Valley. Naturhistorisches Museum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Ausstellung] Ausstellung zum 100. Geburtstag von André Pirlot</title>
@@ -69,10 +77,26 @@
       <guid isPermaLink="false">https://www.vaud.ch/de/tourismus/veranstaltungen/ausstellung-andre-pirlot</guid>
       <description><![CDATA[Temporäre Ausstellung zum 100. Geburtstag von André Pirlot, Morges.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 04 Dec 2026 05:59:47 GMT</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
-      <title>[Morges] [Markt] Brocantissima - 05.-06.12.</title>
+      <title>[Morges] [Ausstellung] Unbelebte Gegenstände, habt ihr denn eine Seele? - bis 11.01.2027</title>
+      <link>https://www.morges.ch/agenda/exposition--objets-inanimes-avez-vous-donc-une-ame--214549</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/exposition--objets-inanimes-avez-vous-donc-une-ame--214549</guid>
+      <description><![CDATA[Kultur und Ausstellung. Morges]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Sat, 05 Dec 2026 03:03:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Familie] Kreative Workshops für Kinder: Herstellung einer Qualle - am Mi 09.12.</title>
+      <link>https://www.morges.ch/agenda/ateliers-creatifs-pour-les-enfants--fabrication-d-une-meduse-214505</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/ateliers-creatifs-pour-les-enfants--fabrication-d-une-meduse-214505</guid>
+      <description><![CDATA[Kreativer Workshop für Kinder. Morges]]></description>
+      <category>Familie</category>
+      <pubDate>Sat, 05 Dec 2026 03:03:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Markt] Brocantissima - bis 06.12.</title>
       <link>https://www.morges.ch/agenda/brocantissima-214528</link>
       <guid isPermaLink="false">https://www.morges.ch/agenda/brocantissima-214528</guid>
       <description><![CDATA[Antiquitätenmarkt. Morges]]></description>
@@ -85,14 +109,6 @@
       <guid isPermaLink="false">https://www.morges.ch/agenda/programme-des-animations-de-noel-2026-214080</guid>
       <description><![CDATA[Festliches Programm und Animationen zur Weihnachtszeit in Morges.]]></description>
       <category>Familie</category>
-      <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] Gemeinsamer Workshop - am Fr 04.12.</title>
-      <link>https://www.morges.ch/agenda/atelier-part-age-213664</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/atelier-part-age-213664</guid>
-      <description><![CDATA[Kreativer und geselliger Workshop in Morges.]]></description>
-      <category>Sonstiges</category>
       <pubDate>Mon, 30 Nov 2026 03:03:03 GMT</pubDate>
     </item>
     <item>
@@ -125,14 +141,6 @@
       <guid isPermaLink="false">https://www.morges.ch/agenda/marche-de-noel-de-morges-213841</guid>
       <description><![CDATA[Traditioneller Weihnachtsmarkt mit festlichen Ständen und Geschenkideen. Weihnachtsmarkt von Morges, Morges.]]></description>
       <category>Markt</category>
-      <pubDate>Sun, 29 Nov 2026 03:03:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Familie] Weihnachtsbaumbeleuchtung - am Fr 04.12.</title>
-      <link>https://www.morges.ch/agenda/illumination-du-sapin-de-noel-214217</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/illumination-du-sapin-de-noel-214217</guid>
-      <description><![CDATA[Feierliche Einschaltung der Weihnachtsbeleuchtung des Tannenbaums. Morges.]]></description>
-      <category>Familie</category>
       <pubDate>Sun, 29 Nov 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
@@ -235,15 +243,23 @@
       <title>[Genf] [Ausstellung] Die Nacht der Escalade</title>
       <link>https://www.geneve.ch/actualites/exposition-nuit-escalade-bibliotheque-geneve</link>
       <guid isPermaLink="false">https://www.geneve.ch/actualites/exposition-nuit-escalade-bibliotheque-geneve</guid>
-      <description><![CDATA[Ausstellung zur Escalade. Bibliothèque de Genève, Genf.]]></description>
+      <description><![CDATA[Ausstellung in der Bibliothèque de Genève, Genf]]></description>
       <category>Ausstellung</category>
       <pubDate>Thu, 05 Nov 2026 03:03:02 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Familie] Workshop für alle: Unsere Verbindungen</title>
+      <title>[Genf] [Führung] Führungen zur Ausstellung brave la nuit / poems for ruptures - bis 13.12.</title>
+      <link>https://www.geneve.ch/agenda/visites-commentees-exposition-brave-nuit-poems-ruptures-nbru-allyl-historiennes-art-mediateurices</link>
+      <guid isPermaLink="false">https://www.geneve.ch/agenda/visites-commentees-exposition-brave-nuit-poems-ruptures-nbru-allyl-historiennes-art-mediateurices</guid>
+      <description><![CDATA[Kommentierte Führungen mit Kunsthistorikerinnen und Kunstvermittlern. Genf]]></description>
+      <category>Fuehrung</category>
+      <pubDate>Thu, 05 Nov 2026 03:03:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Familie] Offenes Atelier – Unsere Verbindungen</title>
       <link>https://plateforme10.ch/events/atelier-tout-public-nos-liens/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/atelier-tout-public-nos-liens/</guid>
-      <description><![CDATA[Intergenerativer Workshop in freiem Zugang zur Ausstellung Modèle animal*. Plateforme 10, Lausanne.]]></description>
+      <description><![CDATA[Intergenerationaler Workshop passend zur Ausstellung Tierisches Modell mit Cyanotypie, Schreiben und Porträts. Plateforme 10, Lausanne.]]></description>
       <category>Familie</category>
       <pubDate>Thu, 05 Nov 2026 01:00:19 GMT</pubDate>
     </item>
