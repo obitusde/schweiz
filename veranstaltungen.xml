@@ -5,15 +5,39 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
+    <item>
+      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</guid>
+      <description><![CDATA[Gruppenausstellung des zeitgenössischen Kunstschaffens. Kunstmuseum Thun, Thun]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
+      <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
+      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Mensch, Erde! – Das Klima im Wandel - bis 13.12.</title>
@@ -21,15 +45,15 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-mensch-erde-das-klima-im-wandel</guid>
       <description><![CDATA[Fuehrungen zur Ausstellung ueber den Klimawandel und Wandel der Erde. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
-      <title>[Bern] [Ausstellung] Roberto Burle Marx. Modernismo tropical - bis 07.02.2027</title>
+      <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
-      <description><![CDATA[Ausstellung im Zentrum Paul Klee, Bern.]]></description>
+      <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Tierzeichnen am Abend - bis 16.12.</title>
@@ -37,7 +61,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/tierzeichnen-am-abend</guid>
       <description><![CDATA[Tierzeichnen am Abend. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Wissen-Saft – Auf ein Glas mit … Tiger Igor - bis 13.12.</title>
@@ -45,7 +69,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/wissen-saft-auf-ein-glas-mit-tiger-igor</guid>
       <description><![CDATA[Wissen-Saft – Auf ein Glas mit … Tiger Igor. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -53,7 +77,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Silizium: Von den Alpen ins Silicon Valley - bis 09.12.</title>
@@ -61,7 +85,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/silizium-von-den-alpen-ins-silicon-valley</guid>
       <description><![CDATA[Ausstellung zur Bedeutung von Silizium von den Alpen bis ins Silicon Valley. Naturhistorisches Museum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Ausstellung] Ausstellung zum 100. Geburtstag von André Pirlot</title>
@@ -69,7 +93,7 @@
       <guid isPermaLink="false">https://www.vaud.ch/de/tourismus/veranstaltungen/ausstellung-andre-pirlot</guid>
       <description><![CDATA[Temporäre Ausstellung zum 100. Geburtstag von André Pirlot, Morges.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Ausstellung] Smith</title>
@@ -142,14 +166,6 @@
       <description><![CDATA[Kreativer Workshop für Kinder. Morges]]></description>
       <category>Familie</category>
       <pubDate>Sat, 05 Dec 2026 03:03:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Markt] Brocantissima - bis 06.12.</title>
-      <link>https://www.morges.ch/agenda/brocantissima-214528</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/brocantissima-214528</guid>
-      <description><![CDATA[Antiquitätenmarkt. Morges]]></description>
-      <category>Markt</category>
-      <pubDate>Tue, 01 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Familie] Weihnachtsanimationen 2026 - bis 09.01.2027</title>
@@ -379,7 +395,7 @@
       <title>[Lausanne] [Festival] Interstices-Festival – Musik für Klavier und Tasteninstrumente</title>
       <link>https://plateforme10.ch/events/festival-interstices-musiques-pour-piano-et-claviers/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/festival-interstices-musiques-pour-piano-et-claviers/</guid>
-      <description><![CDATA[Fünf Tage Konzerte rund um Tasteninstrumente in allen Formen in den Räumen von Plateforme 10 und Partnerorten, Plateforme 10, Lausanne]]></description>
+      <description><![CDATA[Fünf Tage Konzerte in den Räumen von Plateforme 10 mit Klavieren, Akkordeons, elektronischen Keyboards, Orgeln und Synthesizern, Plateforme 10, Lausanne]]></description>
       <category>Festival</category>
       <pubDate>Sat, 05 Sep 2026 00:00:27 GMT</pubDate>
     </item>
@@ -416,20 +432,12 @@
       <pubDate>Wed, 02 Sep 2026 22:49:20 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Führung: Blanc-Gatti. Der Maler der Klänge</title>
+      <title>[Lausanne] [Führung] Oeffentliche Fuehrung: Blanc-Gatti. Der Maler der Klaenge</title>
       <link>https://plateforme10.ch/events/visite-commentee-blanc-gatti-le-peintre-des-sons/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-blanc-gatti-le-peintre-des-sons/</guid>
-      <description><![CDATA[Öffentliche Führung durch die Ausstellung mit Kuratorin Catherine Lepdor im MCBA, Lausanne.]]></description>
+      <description><![CDATA[Führung durch die Ausstellung mit Kuratorin Catherine Lepdor im MCBA, Lausanne.]]></description>
       <category>Fuehrung</category>
       <pubDate>Wed, 02 Sep 2026 00:00:15 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] [Vortrag] Konferenz – Alfredo Jaar - am So 06.12.</title>
-      <link>https://plateforme10.ch/events/conference-alfredo-jaar/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/conference-alfredo-jaar/</guid>
-      <description><![CDATA[Der chilenische Künstler, Architekt und Filmemacher Alfredo Jaar spricht über sein engagiertes Werk. Photo Elysée, Lausanne.]]></description>
-      <category>Vortrag</category>
-      <pubDate>Tue, 01 Sep 2026 00:01:49 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Lesung] Gedichtlesung von Ted Joans durch Jake Lamar</title>
@@ -488,10 +496,10 @@
       <pubDate>Thu, 27 Aug 2026 00:02:03 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Führung: Ted Joans. Black Flower</title>
+      <title>[Lausanne] [Führung] Oeffentliche Fuehrung: Ted Joans. Black Flower</title>
       <link>https://plateforme10.ch/events/visite-commentee-ted-joans-black-flower/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-ted-joans-black-flower/</guid>
-      <description><![CDATA[Führung mit einer Kulturvermittlerin durch die Ausstellung Ted Joans. Black Flower im MCBA, Lausanne.]]></description>
+      <description><![CDATA[Führung durch die Ausstellung mit einer Kunstvermittlerin im MCBA, Lausanne.]]></description>
       <category>Fuehrung</category>
       <pubDate>Thu, 27 Aug 2026 00:02:00 GMT</pubDate>
     </item>
@@ -624,10 +632,10 @@
       <pubDate>Fri, 21 Aug 2026 00:01:33 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Führung: Lucas Erin. Kulturpreis Manor Waadt 2026</title>
+      <title>[Lausanne] [Führung] Oeffentliche Fuehrung: Lucas Erin. Kulturpreis Manor Waadt 2026</title>
       <link>https://plateforme10.ch/events/visite-commentee-lucas-erin-prix-culturel-manor-vaud-2026/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-lucas-erin-prix-culturel-manor-vaud-2026/</guid>
-      <description><![CDATA[Führung mit dem Künstler und Kuratorin Nicole Schweizer durch die Ausstellung im MCBA, Lausanne.]]></description>
+      <description><![CDATA[Führung mit dem Künstler und Kuratorin Nicole Schweizer im MCBA, Lausanne.]]></description>
       <category>Fuehrung</category>
       <pubDate>Fri, 14 Aug 2026 00:00:12 GMT</pubDate>
     </item>
@@ -646,6 +654,22 @@
       <description><![CDATA[Entdecken Sie traditionelle Maltechniken für Hintergründe in japanischen Animationen im Stil von Studio Ghibli mit Marcio Barra. Plateforme 10, Lausanne]]></description>
       <category>Fuehrung</category>
       <pubDate>Tue, 07 Jul 2026 00:01:35 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Führung] Fuehrung fuer Kleinkinder: Spiegel, an der Wand...</title>
+      <link>https://plateforme10.ch/events/visite-des-tout-petits-miroir-o-miroir/</link>
+      <guid isPermaLink="false">https://plateforme10.ch/events/visite-des-tout-petits-miroir-o-miroir/</guid>
+      <description><![CDATA[Sensorischer Erkundungspfad durch die Sammlung für die Jüngsten im MCBA, Lausanne.]]></description>
+      <category>Fuehrung</category>
+      <pubDate>Wed, 10 Jun 2026 00:02:05 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Führung] Fuehrung fuer Kleinkinder: Es war ein kleines Schiff</title>
+      <link>https://plateforme10.ch/events/visite-des-tout-petits-il-etait-un-petit-navire/</link>
+      <guid isPermaLink="false">https://plateforme10.ch/events/visite-des-tout-petits-il-etait-un-petit-navire/</guid>
+      <description><![CDATA[Sensorischer Erkundungspfad für die Jüngsten passend zur Sammlung im MCBA, Lausanne.]]></description>
+      <category>Fuehrung</category>
+      <pubDate>Wed, 10 Jun 2026 00:02:05 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Führung] Führung – Matrimoine-Tage</title>
