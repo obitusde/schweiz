@@ -5,15 +5,15 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:59:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
-      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
-      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
+      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</guid>
+      <description><![CDATA[Gruppenausstellung des zeitgenössischen Kunstschaffens. Kunstmuseum Thun, Thun]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
@@ -21,7 +21,15 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
       <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
+      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -29,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Mensch, Erde! – Das Klima im Wandel - bis 13.12.</title>
@@ -37,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-mensch-erde-das-klima-im-wandel</guid>
       <description><![CDATA[Fuehrungen zur Ausstellung ueber den Klimawandel und Wandel der Erde. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -45,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Tierzeichnen am Abend - bis 16.12.</title>
@@ -53,7 +61,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/tierzeichnen-am-abend</guid>
       <description><![CDATA[Tierzeichnen am Abend. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Wissen-Saft – Auf ein Glas mit … Tiger Igor - bis 13.12.</title>
@@ -61,7 +69,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/wissen-saft-auf-ein-glas-mit-tiger-igor</guid>
       <description><![CDATA[Wissen-Saft – Auf ein Glas mit … Tiger Igor. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -69,15 +77,23 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
-      <title>[Bern] [Ausstellung] Silizium: Von den Alpen ins Silicon Valley - bis 09.12.</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/silizium-von-den-alpen-ins-silicon-valley</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/silizium-von-den-alpen-ins-silicon-valley</guid>
-      <description><![CDATA[Ausstellung zur Bedeutung von Silizium von den Alpen bis ins Silicon Valley. Naturhistorisches Museum Bern, Bern.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Wed, 09 Dec 2026 05:59:44 GMT</pubDate>
+      <title>[Morges] [Konzert] Weihnachtsoratorium 2026 - 12.-13.12.</title>
+      <link>https://www.morges.ch/agenda/oratorio-de-noel-2026-213828</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/oratorio-de-noel-2026-213828</guid>
+      <description><![CDATA[Oratorio de Noël in Morges.]]></description>
+      <category>Konzert</category>
+      <pubDate>Thu, 10 Dec 2026 03:03:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Markt] Sonntagsöffnung der kleinen Geschäfte - am So 13.12.</title>
+      <link>https://www.morges.ch/agenda/ouverture-dominicale-des-petits-commerces-214047</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/ouverture-dominicale-des-petits-commerces-214047</guid>
+      <description><![CDATA[Sonntagsöffnung der kleinen Geschäfte in Morges.]]></description>
+      <category>Markt</category>
+      <pubDate>Thu, 10 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Ausstellung] Archisatire</title>
@@ -173,14 +189,6 @@
       <guid isPermaLink="false">https://www.morges.ch/agenda/exposition--objets-inanimes-avez-vous-donc-une-ame--214549</guid>
       <description><![CDATA[Kultur und Ausstellung. Morges]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sat, 05 Dec 2026 03:03:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Familie] Kreative Workshops für Kinder: Herstellung einer Qualle - am Mi 09.12.</title>
-      <link>https://www.morges.ch/agenda/ateliers-creatifs-pour-les-enfants--fabrication-d-une-meduse-214505</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/ateliers-creatifs-pour-les-enfants--fabrication-d-une-meduse-214505</guid>
-      <description><![CDATA[Kreativer Workshop für Kinder. Morges]]></description>
-      <category>Familie</category>
       <pubDate>Sat, 05 Dec 2026 03:03:02 GMT</pubDate>
     </item>
     <item>
