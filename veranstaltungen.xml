@@ -5,7 +5,7 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:59:44 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
@@ -13,7 +13,23 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
       <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</guid>
+      <description><![CDATA[Gruppenausstellung des zeitgenössischen Kunstschaffens. Kunstmuseum Thun, Thun]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
+      <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -21,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Mensch, Erde! – Das Klima im Wandel - bis 13.12.</title>
@@ -29,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fuehrungen-mensch-erde-das-klima-im-wandel</guid>
       <description><![CDATA[Fuehrungen zur Ausstellung ueber den Klimawandel und Wandel der Erde. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -37,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Tierzeichnen am Abend - bis 16.12.</title>
@@ -45,7 +61,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/tierzeichnen-am-abend</guid>
       <description><![CDATA[Tierzeichnen am Abend. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Wissen-Saft – Auf ein Glas mit … Tiger Igor - bis 13.12.</title>
@@ -53,7 +69,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/wissen-saft-auf-ein-glas-mit-tiger-igor</guid>
       <description><![CDATA[Wissen-Saft – Auf ein Glas mit … Tiger Igor. Naturhistorisches Museum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -61,7 +77,15 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Fri, 11 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 05:59:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Theater] Benjamin Millepied - am Di 15.12.</title>
+      <link>https://www.morges.ch/agenda/theatre-de-beausobre--benjamin-millepied-213447</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--benjamin-millepied-213447</guid>
+      <description><![CDATA[Tanzaufführung von Benjamin Millepied im Théâtre de Beausobre in Morges. Théâtre de Beausobre, Morges]]></description>
+      <category>Theater</category>
+      <pubDate>Sat, 12 Dec 2026 03:03:00 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Theater] RosaLune - am So 13.12.</title>
@@ -80,7 +104,7 @@
       <pubDate>Fri, 11 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
-      <title>[Morges] [Konzert] Weihnachtsoratorium 2026 - 12.-13.12.</title>
+      <title>[Morges] [Konzert] Weihnachtsoratorium 2026 - bis 13.12.</title>
       <link>https://www.morges.ch/agenda/oratorio-de-noel-2026-213828</link>
       <guid isPermaLink="false">https://www.morges.ch/agenda/oratorio-de-noel-2026-213828</guid>
       <description><![CDATA[Oratorio de Noël in Morges.]]></description>
@@ -149,22 +173,6 @@
       <guid isPermaLink="false">https://elysee.ch/expositions/helene-binet/</guid>
       <description><![CDATA[Architekturfotografie im Photo Elysee, Lausanne.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sun, 06 Dec 2026 03:03:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] Bulgarischer Gesang: Workshop mit Dessislava Stefanova - am Fr 11.12.</title>
-      <link>https://www.morges.ch/agenda/chant-bulgare-stage-avec-dessislava-stefanova-214216</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/chant-bulgare-stage-avec-dessislava-stefanova-214216</guid>
-      <description><![CDATA[Gesangsworkshop in Morges.]]></description>
-      <category>Sonstiges</category>
-      <pubDate>Sun, 06 Dec 2026 03:03:01 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Theater] Der Nussknacker-Ballett - am Fr 11.12.</title>
-      <link>https://www.morges.ch/agenda/le-ballet-casse-noisette-au-theatre-de-beausobre-213827</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/le-ballet-casse-noisette-au-theatre-de-beausobre-213827</guid>
-      <description><![CDATA[Ballettauffuehrung im Theatre de Beausobre, Morges.]]></description>
-      <category>Theater</category>
       <pubDate>Sun, 06 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
@@ -312,10 +320,10 @@
       <pubDate>Thu, 05 Nov 2026 01:00:19 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Führung] Kuratorenführung: Magie und Design</title>
+      <title>[Lausanne] [Führung] Kuratorenführung und Performance – Magie und Design</title>
       <link>https://plateforme10.ch/events/visite-commentee-commissaire-magie-et-design-2/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-commissaire-magie-et-design-2/</guid>
-      <description><![CDATA[Führung mit Kurator Scott Longfellow durch die Ausstellung, gefolgt von einer Performance. Plateforme 10, Lausanne.]]></description>
+      <description><![CDATA[Führung mit Kurator Scott Longfellow und Performance von Anna Zoe Hamm zur Ausstellung Rencontrologie. Plateforme 10, Lausanne]]></description>
       <category>Fuehrung</category>
       <pubDate>Fri, 30 Oct 2026 01:00:13 GMT</pubDate>
     </item>
