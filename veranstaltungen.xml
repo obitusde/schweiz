@@ -5,23 +5,15 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</guid>
-      <description><![CDATA[Gruppenausstellung des zeitgenössischen Kunstschaffens. Kunstmuseum Thun, Thun]]></description>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</guid>
+      <description><![CDATA[Jury-Ausstellung Cantonale Berne Jura 2026/27 im Kunstmuseum Thun.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
-      <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
@@ -29,7 +21,15 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
       <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
+      <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -37,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -45,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Führung] Tierzeichnen am Abend - bis 16.12.</title>
@@ -53,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/tierzeichnen-am-abend</guid>
       <description><![CDATA[Kreatives Tierzeichnen im Naturhistorisches Museum Bern.]]></description>
       <category>Fuehrung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -61,7 +61,23 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Kino] Cinéma Odéon : Noël des enfants de l'Odéon - Mary Anning, chasseuse de fossiles - am So 20.12.</title>
+      <link>https://www.morges.ch/agenda/cinema-odeon--noel-des-enfants-de-l-odeon--mary-anning-chasseuse-de-fossiles-214597</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/cinema-odeon--noel-des-enfants-de-l-odeon--mary-anning-chasseuse-de-fossiles-214597</guid>
+      <description><![CDATA[Filmvorführung für Kinder über die Fossiliensammlerin Mary Anning im Cinéma Odéon., Cinéma Odéon, Morges]]></description>
+      <category>Kino</category>
+      <pubDate>Wed, 16 Dec 2026 03:03:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Theater] Théâtre de Beausobre : Un soir avec Pierre Arditi - am Mo 21.12.</title>
+      <link>https://www.morges.ch/agenda/theatre-de-beausobre--un-soir-avec-pierre-arditi-213452</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--un-soir-avec-pierre-arditi-213452</guid>
+      <description><![CDATA[Bühnenauftritt mit Pierre Arditi im Théâtre de Beausobre., Théâtre de Beausobre, Morges]]></description>
+      <category>Theater</category>
+      <pubDate>Wed, 16 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Markt] Sonntagsöffnung der kleinen Geschäfte - am So 20.12.</title>
@@ -102,14 +118,6 @@
       <description><![CDATA[Tanzperformance der Nachwuchskompanie von Hofesh Shechter. Théâtre de Beausobre, Morges.]]></description>
       <category>Theater</category>
       <pubDate>Sun, 13 Dec 2026 03:03:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Theater] Benjamin Millepied - am Di 15.12.</title>
-      <link>https://www.morges.ch/agenda/theatre-de-beausobre--benjamin-millepied-213447</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--benjamin-millepied-213447</guid>
-      <description><![CDATA[Tanzaufführung von Benjamin Millepied im Théâtre de Beausobre in Morges. Théâtre de Beausobre, Morges]]></description>
-      <category>Theater</category>
-      <pubDate>Sat, 12 Dec 2026 03:03:00 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Ausstellung] Archisatire</title>
@@ -312,12 +320,12 @@
       <pubDate>Tue, 27 Oct 2026 01:00:30 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Familie] Familientag – Tiere im Museum! - am Di 15.12.</title>
-      <link>https://plateforme10.ch/events/dimanche-en-famille-les-animaux-au-musee/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/dimanche-en-famille-les-animaux-au-musee/</guid>
-      <description><![CDATA[Geselliger Sonntag rund um die Tierfotografie zur Ausstellung Modèle animal. Photo Elysée, Lausanne.]]></description>
-      <category>Familie</category>
-      <pubDate>Thu, 15 Oct 2026 00:00:32 GMT</pubDate>
+      <title>[Pully VD] [Kino] Filmvorführung: Houdini</title>
+      <link>https://plateforme10.ch/events/projection-du-film-houdini-au-cinema-cityclub/</link>
+      <guid isPermaLink="false">https://plateforme10.ch/events/projection-du-film-houdini-au-cinema-cityclub/</guid>
+      <description><![CDATA[Harry träumt von einer Karriere als Magier und will an einem Wettbewerb in New York teilnehmen. Cinéma CityClub, Pully]]></description>
+      <category>Kino</category>
+      <pubDate>Fri, 16 Oct 2026 00:00:34 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Führung] Führung: Tierisches Modell. 200 Jahre Fotografie</title>
