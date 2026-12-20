@@ -5,23 +5,23 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</guid>
-      <description><![CDATA[Jury-Ausstellung Cantonale Berne Jura 2026/27 im Kunstmuseum Thun.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Sat, 19 Dec 2026 05:59:45 GMT</pubDate>
-    </item>
     <item>
       <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
       <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sat, 19 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</guid>
+      <description><![CDATA[Gruppenausstellung des zeitgenössischen Kunstschaffens. Kunstmuseum Thun, Thun]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Sun, 20 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -29,7 +29,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sat, 19 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -37,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sat, 19 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -45,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sat, 19 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Thun] [Ausstellung] Alle Jahre wieder. 78 Jahre jurieren, ausstellen und sammeln - bis 21.02.2027</title>
@@ -53,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/alle-jahre-wieder-78-jahre-jurieren-ausstellen-und-sammeln</guid>
       <description><![CDATA[Die besten Schweizer Pressezeichnungen des Jahres. Kunstmuseum Thun, Thun]]></description>
       <category>Ausstellung</category>
-      <pubDate>Sat, 19 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Markt] Abendveranstaltung und Nachtmarkt - am Di 22.12.</title>
@@ -86,22 +86,6 @@
       <description><![CDATA[Sonntagsverkauf und Animationen in den kleinen Geschäften in Morges.]]></description>
       <category>Markt</category>
       <pubDate>Tue, 15 Dec 2026 03:03:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Konzert] Concert - Mini-festival à la Fondation Résonnance avec Elizabeth Sombart et Fabrice Eulry - am Sa 19.12.</title>
-      <link>https://www.morges.ch/agenda/concert--mini-festival-a-la-fondation-resonnance-avec-elizabeth-sombart-et-fabrice-eulry-212723</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/concert--mini-festival-a-la-fondation-resonnance-avec-elizabeth-sombart-et-fabrice-eulry-212723</guid>
-      <description><![CDATA[Konzert und Mini-Festival mit Elizabeth Sombart und Fabrice Eulry. Fondation Resonnance, Morges.]]></description>
-      <category>Konzert</category>
-      <pubDate>Mon, 14 Dec 2026 03:03:02 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Theater] Hofesh Shechter II - am Sa 19.12.</title>
-      <link>https://www.morges.ch/agenda/theatre-de-beausobre--hofesh-shechter-ii-213451</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--hofesh-shechter-ii-213451</guid>
-      <description><![CDATA[Tanzperformance der Nachwuchskompanie von Hofesh Shechter. Théâtre de Beausobre, Morges.]]></description>
-      <category>Theater</category>
-      <pubDate>Sun, 13 Dec 2026 03:03:03 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Ausstellung] Archisatire</title>
