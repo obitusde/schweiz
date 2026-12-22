@@ -5,23 +5,23 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-2027</guid>
-      <description><![CDATA[Gruppenausstellung des zeitgenössischen Kunstschaffens. Kunstmuseum Thun, Thun]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
-    </item>
     <item>
       <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
       <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
       <category>Ausstellung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</guid>
+      <description><![CDATA[Jury-Ausstellung Cantonale Berne Jura 2026/27 im Kunstmuseum Thun.]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -29,7 +29,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -37,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -45,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Thun] [Ausstellung] Alle Jahre wieder. 78 Jahre jurieren, ausstellen und sammeln - bis 21.02.2027</title>
@@ -53,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/alle-jahre-wieder-78-jahre-jurieren-ausstellen-und-sammeln</guid>
       <description><![CDATA[Die besten Schweizer Pressezeichnungen des Jahres. Kunstmuseum Thun, Thun]]></description>
       <category>Ausstellung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Führung] Einführung in das Schneiden mit der Schere</title>
@@ -61,7 +61,63 @@
       <guid isPermaLink="false">https://www.vaud.ch/de/tourismus/veranstaltungen/einfuhrung-in-das-schneiden-mit-der-schere</guid>
       <description><![CDATA[Einführung in das Schneiden mit der Schere. Morges]]></description>
       <category>Fuehrung</category>
-      <pubDate>Mon, 21 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Ausstellung] Magie und Design</title>
+      <link>https://mudac.ch/expositions/magie-et-design/</link>
+      <guid isPermaLink="false">https://mudac.ch/expositions/magie-et-design/</guid>
+      <description><![CDATA[Ausstellung zum Thema Magie und Design. mudac, Lausanne]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Ausstellung] Ted Joans</title>
+      <link>https://www.mcba.ch/expositions/ted-joans/</link>
+      <guid isPermaLink="false">https://www.mcba.ch/expositions/ted-joans/</guid>
+      <description><![CDATA[Ausstellung zu Ted Joans. Musée cantonal des Beaux-Arts, Lausanne]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Ausstellung] Lucas Erin</title>
+      <link>https://www.mcba.ch/expositions/lucas-erin/</link>
+      <guid isPermaLink="false">https://www.mcba.ch/expositions/lucas-erin/</guid>
+      <description><![CDATA[Ausstellung des Künstlers Lucas Erin. Musée cantonal des Beaux-Arts, Lausanne]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Ausstellung] Tustiermodell</title>
+      <link>https://elysee.ch/expositions/modele-animal/</link>
+      <guid isPermaLink="false">https://elysee.ch/expositions/modele-animal/</guid>
+      <description><![CDATA[Ausstellung im Photo Elysée, Lausanne.]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Ausstellung] Blanc Gatti</title>
+      <link>https://www.mcba.ch/expositions/blanc-gatti/</link>
+      <guid isPermaLink="false">https://www.mcba.ch/expositions/blanc-gatti/</guid>
+      <description><![CDATA[Ausstellung des Künstlerduos Blanc Gatti. Musée cantonal des Beaux-Arts, Lausanne]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Lausanne] [Ausstellung] Edouard Chapallaz</title>
+      <link>https://mudac.ch/expositions/edouard-chapallaz/</link>
+      <guid isPermaLink="false">https://mudac.ch/expositions/edouard-chapallaz/</guid>
+      <description><![CDATA[Werkschau des Keramikers Edouard Chapallaz. mudac, Lausanne]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Theater] Thomas Wiesel - am Do 14.01.2027</title>
+      <link>https://www.morges.ch/agenda/theatre-de-beausobre--thomas-wiesel-213454</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--thomas-wiesel-213454</guid>
+      <description><![CDATA[Comedy-Auftritt des bekannten Schweizer Komikers. Théâtre de Beausobre, Morges.]]></description>
+      <category>Theater</category>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] Lotto - am So 10.01.2027</title>
@@ -86,14 +142,6 @@
       <description><![CDATA[Animation und Markt bei Nacht. Morges.]]></description>
       <category>Markt</category>
       <pubDate>Thu, 17 Dec 2026 03:03:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Morges] [Theater] Théâtre de Beausobre : Un soir avec Pierre Arditi - am Mo 21.12.</title>
-      <link>https://www.morges.ch/agenda/theatre-de-beausobre--un-soir-avec-pierre-arditi-213452</link>
-      <guid isPermaLink="false">https://www.morges.ch/agenda/theatre-de-beausobre--un-soir-avec-pierre-arditi-213452</guid>
-      <description><![CDATA[Bühnenauftritt mit Pierre Arditi im Théâtre de Beausobre., Théâtre de Beausobre, Morges]]></description>
-      <category>Theater</category>
-      <pubDate>Wed, 16 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Ausstellung] Archisatire</title>
@@ -352,14 +400,6 @@
       <pubDate>Thu, 10 Sep 2026 00:00:33 GMT</pubDate>
     </item>
     <item>
-      <title>[Lausanne] [Ausstellung] Magie und Design</title>
-      <link>https://plateforme10.ch/events/vernissage-magie-et-design/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/vernissage-magie-et-design/</guid>
-      <description><![CDATA[Eröffnung der neuen Saison mit den Ausstellungen Hocus Pocus und Rencontrologie im mudac, Lausanne.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Wed, 09 Sep 2026 00:00:31 GMT</pubDate>
-    </item>
-    <item>
       <title>[Lausanne] [Festival] Interstices-Festival – Musik für Klavier und Tasteninstrumente</title>
       <link>https://plateforme10.ch/events/festival-interstices-musiques-pour-piano-et-claviers/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/festival-interstices-musiques-pour-piano-et-claviers/</guid>
@@ -526,22 +566,6 @@
       <description><![CDATA[Sensorischer Erkundungspfad für die Jüngsten passend zur Sammlung im MCBA, Lausanne.]]></description>
       <category>Fuehrung</category>
       <pubDate>Wed, 10 Jun 2026 00:02:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] [Führung] Führung – Matrimoine-Tage</title>
-      <link>https://plateforme10.ch/events/visite-commentee-journees-du-matrimoine/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-journees-du-matrimoine/</guid>
-      <description><![CDATA[Spezielle Führung zum Werk der Reisenden, Fotografin und Schriftstellerin Ella Maillart. Photo Elysée, Lausanne]]></description>
-      <category>Fuehrung</category>
-      <pubDate>Sat, 23 May 2026 00:00:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] [Vortrag] Runde Tischgespräche: (Wieder)lernen zu sehen</title>
-      <link>https://plateforme10.ch/events/table-ronde-reapprendre-a-voir/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/table-ronde-reapprendre-a-voir/</guid>
-      <description><![CDATA[Diskussionsrunde im Rahmen des Zyklus IMAGES SENSIBLES über die Bedeutung der Bildanalyse in einer bildgesättigten Welt. Photo Elysée, Lausanne]]></description>
-      <category>Vortrag</category>
-      <pubDate>Sat, 23 May 2026 00:00:38 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Vortrag] Runde Tischgespräche: Widerstehen!</title>
