@@ -1,5 +1,5 @@
 === VERANSTALTUNGEN-FEED PROTOKOLL ===
-Start: 21.12.2026, 06:59:45
+Start: 22.12.2026, 06:59:45
 Regeln: max. 120 min ab Morges (Ausnahmen: zürich, zurich, bern), max. 365 Tage Laufzeit
 Bedeutung: bis 30 min -> Rang 3, bis 60 min -> Rang 2, darueber -> Rang 1
 
@@ -26,40 +26,39 @@ Statischer Filter (Keywords):
 - Geloescht [Keyword 'boutchous']: 'Cinéma Odéon : Ciné'Boutchous - Projection de "Timioche"'
 - Geloescht [Keyword 'lanterne magique']: 'Cinéma Odéon : La Lanterne magique'
 - Geloescht [Keyword 'boutchous']: 'Cinéma Odéon : Ciné'Boutchous'
-- Geloescht [Keyword 'dauerausstellung']: 'Für die Katz'
-- Geloescht [Keyword 'dauerausstellung']: 'MONICA URSINA JÄGER. STATES OF PLANETARY BEING'
-- Geloescht [Keyword 'dauerausstellung']: 'Einstein Museum'
-- Geloescht [Keyword 'dauerausstellung']: 'AESCHLIMANN CORTI-STIPENDIUM'
-- Geloescht [Keyword 'dauerausstellung']: 'Höhepunkte der Sammlung'
-- Geloescht [Keyword 'dauerausstellung']: 'Souvenir Selfies, Kitsch und Gipfelsteine'
-- Geloescht [Keyword 'dauerausstellung']: 'Moneyverse Ausstellung'
-- Geloescht [Keyword 'dauerausstellung']: 'Franz Gertsch. Blow-Up (Part I)'
+- Geloescht [Keyword 'dauerausstellung']: 'BEWEGUNGEN. NEUE DAUERAUSSTELLUNG'
 - Geloescht [Keyword 'dauerausstellung']: 'Audiowalk durch die Nationalbibliothek: LEISES RUMOREN'
+- Geloescht [Keyword 'dauerausstellung']: 'Unterwegs Wandern in der Schweiz'
+- Geloescht [Keyword 'dauerausstellung']: 'Höhepunkte der Sammlung'
+- Geloescht [Keyword 'dauerausstellung']: 'Franz Gertsch. Blow-Up (Part I)'
+- Geloescht [Keyword 'dauerausstellung']: 'Moneyverse Ausstellung'
+- Geloescht [Keyword 'dauerausstellung']: 'Einstein Museum Dauerausstellung'
+- Geloescht [Keyword 'dauerausstellung']: 'Out of the box Was sich in Archivschachteln alles verbirgt.'
+- Geloescht [Keyword 'dauerausstellung']: 'Lika Nüssli: ›Für die Katz‹'
+- Geloescht [Keyword 'dauerausstellung']: 'Souvenir Selfies, Kitsch und Gipfelsteine'
 - Geloescht [Keyword 'dauerausstellung']: 'Von Höhenfeuern, Smartphones und Cyborgs Die Kernausstellung'
-- Geloescht [Keyword 'dauerausstellung']: 'Macherinnen Frauengeschichte aus Burgdorf und dem Emmental'
+- Geloescht [Keyword 'dauerausstellung']: 'Cantonale Berne Jura 2026/2027'
 - Geloescht [Keyword 'rüttihubelbad']: 'Faszination Resonanz: kleine Impulse – grosse Wirkung'
 
-Aus Cache uebernommen (234):
+Aus Cache uebernommen (258):
+- Cache: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne'
 - Cache: 'Ursula. Blühendes Gift'
+- Cache: 'Georges Wenger'
+- Cache: 'Cantonale Berne Jura Die gute Form'
+- Cache: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend'
 - Cache: 'Philip Guston: Seeking the New'
 - Cache: 'SAC-Kunstpreis – Massimiliano Rossetto'
-- Cache: 'Kantonale Bern Jura'
-- Cache: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend'
-- Cache: 'Cantonale Berne Jura Die gute Form'
 - Cache: 'Franz Gertsch: Guadeloupe'
-- Cache: 'Kantonale Bern Jura'
-- Cache: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne'
-- Cache: 'Unterwegs Wandern in der Schweiz'
 - Cache: 'Franz Gertsch: Blow-Up (Part II)'
+- Cache: 'Monica Ursina Jäger: States of Planetary Being'
+- Cache: 'Kantonale Bern Jura'
+- Cache: 'Aeschlimann Corti-Stipendium'
 - Cache: 'Museumsnacht Bern 2027'
-- Cache: 'Georges Wenger'
 - Cache: 'Zeitheldinnen auf der Spur: Ein Rätselspiel durch den BOGA'
 - Cache: 'Goldrichtig – Ist Goldrecycling die Zukunft?'
-- Cache: 'Die Zeit ins Bild gerückt 150 Jahre Klassenfotos'
 - Cache: 'Peter Fischli: Wir Ungestalten'
 - Cache: 'Macht und Heimat: Föderalismus in der Schweiz und anderswo'
 - Cache: 'Murten, ausgeschlachtet: Ein Sieg wird in Szene gesetzt'
-- Cache: 'Die Post vor 60 Jahren'
 - Cache: 'ESSS-III-WEEE Hefte, die die Schweizer Jugend prägt'
 - Cache: 'Streifzug durch die Schulgeschichte: 80’000 Dinge, die Schule mach(t)en'
 - Cache: 'Historische Lektion'
@@ -79,6 +78,17 @@ Aus Cache uebernommen (234):
 - Cache: 'Lyna Beggah + Alessandro Ferrari Kiefer Hablitzel | Göhner Kunstpreis'
 - Cache: 'Beat Jost zu Hause'
 - Cache: 'Bar der toten Tiere'
+- Cache: 'Gruener Winterspeck Pflanzliche Oele und Fette'
+- Cache: 'Einführung in das Schneiden mit der Schere'
+- Cache: 'Magie und Design'
+- Cache: 'Ted Joans'
+- Cache: 'Lucas Erin'
+- Cache: 'Tustiermodell'
+- Cache: 'Blanc Gatti'
+- Cache: 'Edouard Chapallaz'
+- Cache: 'Basel auf dem Teller – Kulinarische Stadtgeschichte(n)'
+- Cache: 'Lotto'
+- Cache: 'Der tolle Tag oder Die Hochzeit des Figaro'
 - Cache: 'Knack die Nuss!'
 - Cache: 'Abendveranstaltung und Nachtmarkt'
 - Cache: 'Cinéma Odéon : Noël des enfants de l'Odéon - Mary Anning, chasseuse de fossiles'
@@ -131,6 +141,14 @@ Aus Cache uebernommen (234):
 - Cache: 'Kurs auf die Welt: Peru'
 - Cache: 'Und wenn die Zeit nicht existieren würde?'
 - Cache: 'Die Witwe'
+- Cache: 'Weihnachten der Buchhandlungen und Boutiquen von Plateforme 10'
+- Cache: 'Alberto Giacometti und der Sockel'
+- Cache: 'Caroline Bachmann: Wenn die Sonne'
+- Cache: 'Trevor Yeung: Gut für dich'
+- Cache: 'Paris Die Stadt ohne Ende'
+- Cache: 'Eine Stunde, um auf dich zu warten'
+- Cache: 'Heidi Abel – TV-Star der ersten Stunde'
+- Cache: 'Vortrag – Manuel Herz / The Life of Buildings'
 - Cache: 'Gold – von Glanz- und Schattenseiten'
 - Cache: 'Festival Les Urbaines – Chance Sayela – Finn Kennedy'
 - Cache: 'Familienbesuch'
@@ -164,6 +182,7 @@ Aus Cache uebernommen (234):
 - Cache: 'Dominik Zietlow. Nur die Berge begegnen sich nie. Manor Kunstpreis Zentralschweiz Luzern'
 - Cache: 'Theatererfahrung im Théâtre de Beausobre'
 - Cache: 'Halloween-Fest'
+- Cache: 'Die Lithographie im weiblichen Sinne – Begegnung'
 - Cache: 'Konzert der jungen Virtuosen aus Armenien'
 - Cache: 'Salamander-Festival'
 - Cache: 'Traum-Ankleide'
@@ -200,6 +219,15 @@ Aus Cache uebernommen (234):
 - Cache: 'Die ländliche Welt übersetzen. Holzkirchen, Freilichtmuseen und moderne Architektur im Ostmitteleuropa der Zwischenkriegszeit'
 - Cache: 'Toxic Rock'
 - Cache: 'Grosser Herbstmarkt'
+- Cache: 'Kurzfilmnacht'
+- Cache: 'Stand Morges Région Tourisme am Herbst-Grossmarkt'
+- Cache: 'Partizipatives Malatelier'
+- Cache: 'Poetische Lesung: Dérives von Silvia Härri'
+- Cache: 'Humor im Kino: Artus mit "Le show XXL au cinéma"'
+- Cache: 'Zaubershow mit Marco Smacchia'
+- Cache: 'Kommentierte Führung: Magie und Design x Opéra de Lausanne'
+- Cache: 'Salon der Gründer'
+- Cache: 'Von der Stein zur Bild. Lithographie im postdigitalen Zeitalter'
 - Cache: 'Musikalische Frueherziehung in der Bibliothek'
 - Cache: 'SBB Mobile App kennenlernen und nutzen'
 - Cache: 'Impact Innovation Summit - Showcase'
@@ -267,21 +295,18 @@ Aus Cache uebernommen (234):
 - Cache: 'Marie Ducaté. Gleichzeitige'
 - Cache: 'Das Leben der Genfer Cafés'
 - Cache: 'Zarte Knöpfe'
-- Cache: 'Die Abenteuer von Gouttelette, auf der Suche nach der verlorenen Zeit'
 - Cache: 'Oeffentliche Fuehrung: Lucas Erin. Kulturpreis Manor Waadt 2026'
 - Cache: 'Fuehrung fuer Kleinkinder: Spiegel, an der Wand...'
 - Cache: 'Fuehrung fuer Kleinkinder: Es war ein kleines Schiff'
-- Cache: 'Führung – Matrimoine-Tage'
-- Cache: 'Runde Tischgespräche: (Wieder)lernen zu sehen'
 - Cache: 'Runde Tischgespräche: Widerstehen!'
 
-KI-Filter / Cache-Loeschungen (151):
-- Geloescht [Cache: Dauerausstellung]: 'Anno 1811 - Die Anfänge der Blasmusik in der Schweiz'
+KI-Filter / Cache-Loeschungen (157):
+- Geloescht [Cache: Dauerausstellung]: 'Die Wunderkammern'
+- Geloescht [Cache: Dauerausstellung]: 'Macherinnen Frauengeschichte aus Burgdorf und dem Emmental'
+- Geloescht [Cache: Dauerausstellung]: 'Stress. Eine Ausstellung, die Mut macht'
 - Geloescht [Cache: Dauerausstellung]: 'Mensch, Erde! – Das Klima im Wandel'
 - Geloescht [Cache: Dauerausstellung]: 'Wunderkammer Die Schausammlung'
-- Geloescht [Cache: Dauerausstellung]: 'Stress. Eine Ausstellung, die Mut macht'
-- Geloescht [Cache: Dauerausstellung]: 'Die Wunderkammern'
-- Geloescht [Cache: Dauerausstellung]: 'Out of the box'
+- Geloescht [Cache: Dauerausstellung]: 'Anno 1811 - Die Anfänge der Blasmusik in der Schweiz'
 - Geloescht [Cache: Dauerausstellung]: 'Freiheit! Eine musikalische Annäherung'
 - Geloescht [Cache: Duplikat]: 'Ciao Schultrauma'
 - Geloescht [Cache: Ort unbekannt]: 'Bowling à gogo'
@@ -289,6 +314,15 @@ KI-Filter / Cache-Loeschungen (151):
 - Geloescht [Cache: Ort unbekannt]: 'Einführung in die Klöppelspitze'
 - Geloescht [Cache: Ort unbekannt]: 'Vorführungen von Klöppelspitzen'
 - Geloescht [Cache: Ort unbekannt]: 'Aktivitäten auf dem Bauernhof, mit der Familie'
+- Geloescht [Cache: Dauerausstellung]: 'Collection'
+- Geloescht [Cache: Dauerausstellung]: 'Die Sammlung'
+- Geloescht [Cache: Dauerausstellung]: 'Mit fliegendem Teppich durch die Geschichte'
+- Geloescht [Cache: Dauerausstellung]: 'Ideen Schweiz'
+- Geloescht [Cache: Dauerausstellung]: 'Einfach Zürich'
+- Geloescht [Cache: Dauerausstellung]: 'Geschichte Schweiz'
+- Geloescht [Cache: Dauerausstellung]: 'Seidenband. Kapital, Kunst & Krise'
+- Geloescht [Cache: Dauerausstellung]: 'Wildes Baselbiet. Tieren und Pflanzen auf der Spur'
+- Geloescht [Cache: Event ausschließlich für Senioren oder Frauen]: 'Cours de danse de Salon 60+'
 - Geloescht [Cache: Ort unbekannt]: 'Samedi à la Pati!'
 - Geloescht [Cache: Vergangenes Datum]: 'Pas Seul à Noël'
 - Geloescht [Cache: Vergangenes Datum]: 'Distribution de brioches de la Galette des Rois'
@@ -322,6 +356,8 @@ KI-Filter / Cache-Loeschungen (151):
 - Geloescht [Cache: Ort unbekannt]: 'Creed – Weathered (Deluxe Edition / Remastered 2026)'
 - Geloescht [Cache: Ort unbekannt]: 'Stereophonics – Tune! Ultimate Collection 96 - 26'
 - Geloescht [Cache: Keine Veranstaltung in der Schweiz]: 'Kula Shaker – Shower Your Love / Drop In The Sea (Reinkarnate)'
+- Geloescht [Cache: Ort unbekannt]: 'Erika Billeter'
+- Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Atelier d'informatique intergénérationnel pour les seniors'
 - Geloescht [Cache: Ort unbekannt]: 'Travis – Burn This Shit Down (from GTAVI: The Album)'
 - Geloescht [Cache: Ort unbekannt]: 'Théâtre de Beausobre : Un bateau'
 - Geloescht [Cache: Keine Veranstaltung]: 'Within Temptation – Through Fire & Ashes'
@@ -381,6 +417,7 @@ KI-Filter / Cache-Loeschungen (151):
 - Geloescht [Cache: Datum in der Vergangenheit]: 'Comment concevoir des villes habitables ?'
 - Geloescht [Cache: Ausschlusskriterium Senioren]: 'Thé dansant pour les seniors'
 - Geloescht [Cache: Ort unbekannt]: 'Vernissage de la fresque participative d'Espace Couvaloup'
+- Geloescht [Cache: Vergangener Anlass]: 'Gruppenausstellung «Fotografie und Skulptur im Dialog» von Gabriela Feldmann, Brigitte Hunziker und Eugen Perez'
 - Geloescht [Cache: Ort unbekannt]: 'Like Alice - Concert Rock au Easy Rider Bar'
 - Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Danse et convivialité : le thé dansant seniors à ne pas manquer !'
 - Geloescht [Cache: Datum in der Vergangenheit]: 'Espace 81 - exposition André Pirlot'
@@ -400,6 +437,7 @@ KI-Filter / Cache-Loeschungen (151):
 - Geloescht [Cache: Ort unbekannt]: 'Samedi à la Pati !'
 - Geloescht [Cache: Ort unbekannt]: 'Ouverture de la patinoire'
 - Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Cours de danse de Salon 60+'
+- Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Atelier d'informatique intergénérationnel pour les seniors'
 - Geloescht [Cache: Datum in der Vergangenheit]: 'Journée d'étude sur l'espionnage et la résistance au Château de Morges'
 - Geloescht [Cache: Datum in der Vergangenheit]: 'Concert - Mini-festival à la Fondation Résonnance avec Elizabeth Sombart et Fabrice Eulry'
 - Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Conférence sur la Mobilité 60+'
@@ -420,38 +458,30 @@ KI-Filter / Cache-Loeschungen (151):
 - Geloescht [Cache: Ort unbekannt]: 'Facebook'
 - Geloescht [Cache: Ort unbekannt]: 'LinkedIn'
 - Geloescht [Cache: Dauerausstellung bis 25.10.2026 (vor dem heutigen Datum 26.11.2026)]: 'Exposition "Observatoires" au MAH: carte blanche à John M Armleder'
-- Geloescht [Cache: Ort unbekannt]: 'LIG x Plateforme 10 – Tournoi d’été'
-- Geloescht [Cache: Duplikat]: 'Visite commentée – Hannah Darabi. Why Don’t You Dance?'
-- Geloescht [Event ausschließlich für Senioren oder Frauen]: 'Cours de danse de Salon 60+' [Feed: Morges Agenda]
-- Geloescht [Events ausschließlich für Senioren oder Frauen]: 'Atelier d'informatique intergénérationnel pour les seniors' [Feed: Morges Agenda]
-- Geloescht [Ort unbekannt]: 'Erika Billeter' [Feed: Platform 10 Expositions]
-- Geloescht [Vergangener Anlass]: 'Gruppenausstellung «Fotografie und Skulptur im Dialog» von Gabriela Feldmann, Brigitte Hunziker und Eugen Perez' [Feed: museum.ch Ausstellungen]
-- Geloescht [Events ausschließlich für Senioren oder Frauen]: 'Atelier d'informatique intergénérationnel pour les seniors' [Feed: Morges Agenda]
 
-Regelfilter Datum/Entfernung/Dauerausstellung (187):
+Regelfilter Datum/Entfernung/Dauerausstellung (188):
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 05.03.2027 an]: 'Ursula. Blühendes Gift' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Georges Wenger' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Cantonale Berne Jura Die gute Form' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 25.09.2027 an]: 'Philip Guston: Seeking the New' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 13.03.2027 an]: 'SAC-Kunstpreis – Massimiliano Rossetto' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Cantonale Berne Jura Die gute Form' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Franz Gertsch: Guadeloupe' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Unterwegs Wandern in der Schweiz' [Feed: Museen Bern]
+- Geloescht [Faengt erst am 13.03.2027 an]: 'Monica Ursina Jäger: States of Planetary Being' [Feed: Museen Bern]
+- Geloescht [Faengt erst am 02.07.2027 an]: 'Aeschlimann Corti-Stipendium' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 19.03.2027 an]: 'Museumsnacht Bern 2027' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Georges Wenger' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Zeitheldinnen auf der Spur: Ein Rätselspiel durch den BOGA' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Goldrichtig – Ist Goldrecycling die Zukunft?' [Feed: Museen Bern]
-- Geloescht [Rang 3, bei 80 min Anreise zaehlt nur Rang 1]: 'Die Zeit ins Bild gerückt 150 Jahre Klassenfotos' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Peter Fischli: Wir Ungestalten' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Macht und Heimat: Föderalismus in der Schweiz und anderswo' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Murten, ausgeschlachtet: Ein Sieg wird in Szene gesetzt' [Feed: Museen Bern]
-- Geloescht [Rang 3, bei 80 min Anreise zaehlt nur Rang 1]: 'Die Post vor 60 Jahren' [Feed: Museen Bern]
 - Geloescht [Rang 3, bei 80 min Anreise zaehlt nur Rang 1]: 'ESSS-III-WEEE Hefte, die die Schweizer Jugend prägt' [Feed: Museen Bern]
 - Geloescht [Rang 3, bei 80 min Anreise zaehlt nur Rang 1]: 'Streifzug durch die Schulgeschichte: 80’000 Dinge, die Schule mach(t)en' [Feed: Museen Bern]
 - Geloescht [Rang 3, bei 80 min Anreise zaehlt nur Rang 1]: 'Historische Lektion' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Beat Jost – Schöne neue Welt' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Destination: Usakos' [Feed: Museen Bern]
-- Geloescht [Dauerausstellung: laeuft noch 589 Tage]: 'Alpensounds' [Feed: Museen Bern]
+- Geloescht [Dauerausstellung: laeuft noch 588 Tage]: 'Alpensounds' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Chips' [Feed: Museen Bern]
 - Geloescht [Vorbei seit 25.11.]: 'Kunst über Mittag' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Future Fashion' [Feed: Museen Bern]
@@ -461,8 +491,11 @@ Regelfilter Datum/Entfernung/Dauerausstellung (187):
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Lyna Beggah + Alessandro Ferrari Kiefer Hablitzel | Göhner Kunstpreis' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Beat Jost zu Hause' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Bar der toten Tiere' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Gruener Winterspeck Pflanzliche Oele und Fette' [Feed: Museen Bern]
+- Geloescht [Zu weit weg: Basel ~140 min ab Morges]: 'Basel auf dem Teller – Kulinarische Stadtgeschichte(n)' [Feed: museum.ch Ausstellungen]
 - Geloescht [Rang 2, bei 100 min Anreise zaehlt nur Rang 1]: 'Knack die Nuss!' [Feed: museum.ch Ausstellungen]
 - Geloescht [Vorbei seit 20.12.]: 'Cinéma Odéon : Noël des enfants de l'Odéon - Mary Anning, chasseuse de fossiles' [Feed: Morges Agenda]
+- Geloescht [Vorbei seit 21.12.]: 'Théâtre de Beausobre : Un soir avec Pierre Arditi' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 20.12.]: 'Sonntagsöffnung der kleinen Geschäfte' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 19.12.]: 'Concert - Mini-festival à la Fondation Résonnance avec Elizabeth Sombart et Fabrice Eulry' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 16.12.]: 'Weihnachtsmannfest auf der Eisbahn' [Feed: Morges Agenda]
@@ -611,27 +644,32 @@ Regelfilter Datum/Entfernung/Dauerausstellung (187):
 - Geloescht [Vorbei seit 29.11.]: 'Marie Ducaté. Gleichzeitige' [Feed: Genf Ausstellungen]
 - Geloescht [Vorbei seit 17.10.]: 'Das Leben der Genfer Cafés' [Feed: Genf Ausstellungen]
 - Geloescht [Vorbei seit 04.10.]: 'Zarte Knöpfe' [Feed: Genf Ausstellungen]
-- Geloescht [Vorbei seit 06.09.]: 'Die Abenteuer von Gouttelette, auf der Suche nach der verlorenen Zeit' [Feed: Morges Agenda]
-- Geloescht [Dublette von 'Kantonale Bern Jura']: 'Kantonale Bern Jura' [Feed: Museen Bern]
 - Geloescht [Dublette von 'Konzert – Les Inouïes de l’HEMU']: 'Konzert – Les Inouïes de l’HEMU' [Feed: Platform 10 Agenda]
 - Geloescht [Dublette von 'Konzert – Les Inouïes de l’HEMU']: 'Die Inouïes der HEMU' [Feed: Platform 10 Agenda]
 - Geloescht [Dublette von 'Immersiver Parcours: Wenn die Magie schiefgeht']: 'Kurzführung – Magie und Design' [Feed: Platform 10 Agenda]
+- Geloescht [Dublette von 'Magie und Design']: 'Magie und Design' [Feed: Platform 10 Agenda]
 
 Ohne KI-Daten uebernommen (0):
 - Keine.
 
-Finale Liste (68 Eintraege):
-- [Museen Bern] [Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027
+Finale Liste (71 Eintraege):
 - [Museen Bern] [Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027
+- [Museen Bern] [Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027
 - [Museen Bern] [Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027
 - [Museen Bern] [Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027
 - [Museen Bern] [Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027
 - [Museen Bern] [Thun] [Ausstellung] Alle Jahre wieder. 78 Jahre jurieren, ausstellen und sammeln - bis 21.02.2027
 - [Vaud.de Morges] [Morges] [Führung] Einführung in das Schneiden mit der Schere
+- [Platform 10 Expositions] [Lausanne] [Ausstellung] Magie und Design
+- [Platform 10 Expositions] [Lausanne] [Ausstellung] Ted Joans
+- [Platform 10 Expositions] [Lausanne] [Ausstellung] Lucas Erin
+- [Platform 10 Expositions] [Lausanne] [Ausstellung] Tustiermodell
+- [Platform 10 Expositions] [Lausanne] [Ausstellung] Blanc Gatti
+- [Platform 10 Expositions] [Lausanne] [Ausstellung] Edouard Chapallaz
+- [Morges Agenda] [Morges] [Theater] Thomas Wiesel - am Do 14.01.2027
 - [Morges Agenda] [Morges] Lotto - am So 10.01.2027
 - [Morges Agenda] [Morges] [Theater] Der tolle Tag oder Die Hochzeit des Figaro - am Mi 13.01.2027
 - [Morges Agenda] [Morges] [Markt] Abendveranstaltung und Nachtmarkt - am Di 22.12.
-- [Morges Agenda] [Morges] [Theater] Théâtre de Beausobre : Un soir avec Pierre Arditi - am Mo 21.12.
 - [Platform 10 Expositions] [Lausanne] [Ausstellung] Archisatire
 - [Platform 10 Expositions] [Lausanne] [Ausstellung] Carte Blanche für Christien Meindertsma
 - [Platform 10 Expositions] [Lausanne] [Ausstellung] Pompidou Homo Urbanus
@@ -664,7 +702,6 @@ Finale Liste (68 Eintraege):
 - [Platform 10 Agenda] [Lausanne] [Ausstellung] Immersiver Parcours: Wenn die Magie schiefgeht
 - [Platform 10 Agenda] [Lausanne] [Familie] Die Kleinen im Museum – Magie und Design
 - [Platform 10 Agenda] [Lausanne] [Vortrag] Konferenz – Amelia Tavella / Was bereits da ist
-- [Platform 10 Agenda] [Lausanne] [Ausstellung] Magie und Design
 - [Platform 10 Agenda] [Lausanne] [Festival] Interstices-Festival – Musik für Klavier und Tasteninstrumente
 - [Platform 10 Agenda] [Lausanne] [Führung] Familienführung – Magie und Design
 - [Platform 10 Agenda] [Lausanne] Workshop – Draw & Drink Spezial Ella Maillart
@@ -686,6 +723,4 @@ Finale Liste (68 Eintraege):
 - [Platform 10 Agenda] [Lausanne] [Führung] Oeffentliche Fuehrung: Lucas Erin. Kulturpreis Manor Waadt 2026
 - [Platform 10 Agenda] [Lausanne] [Führung] Fuehrung fuer Kleinkinder: Spiegel, an der Wand...
 - [Platform 10 Agenda] [Lausanne] [Führung] Fuehrung fuer Kleinkinder: Es war ein kleines Schiff
-- [Platform 10 Agenda] [Lausanne] [Führung] Führung – Matrimoine-Tage
-- [Platform 10 Agenda] [Lausanne] [Vortrag] Runde Tischgespräche: (Wieder)lernen zu sehen
 - [Platform 10 Agenda] [Lausanne] [Vortrag] Runde Tischgespräche: Widerstehen!
