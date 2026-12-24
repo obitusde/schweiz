@@ -5,31 +5,15 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
-    <item>
-      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
-      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
-    </item>
     <item>
       <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</guid>
       <description><![CDATA[Jury-Ausstellung Cantonale Berne Jura 2026/27 im Kunstmuseum Thun.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
-      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
-      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
-      <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -37,7 +21,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -45,15 +29,23 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
       <link>https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</link>
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
-      <description><![CDATA[Kunst und Sehnsuchtsorte im Kunstmuseum Bern, Bern.]]></description>
+      <description><![CDATA[Grosse Sonderausstellung zu Sehnsuchtsorten in der Kunst. Kunstmuseum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Bern] [Führung] Kunst über Mittag</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/kunst-ueber-mittag</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/kunst-ueber-mittag</guid>
+      <description><![CDATA[Werkgespräch in der Mittagspause. Kunstmuseum Bern, Bern]]></description>
+      <category>Fuehrung</category>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Thun] [Ausstellung] Alle Jahre wieder. 78 Jahre jurieren, ausstellen und sammeln - bis 21.02.2027</title>
@@ -61,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/alle-jahre-wieder-78-jahre-jurieren-ausstellen-und-sammeln</guid>
       <description><![CDATA[Die besten Schweizer Pressezeichnungen des Jahres. Kunstmuseum Thun, Thun]]></description>
       <category>Ausstellung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Führung] Einführung in das Schneiden mit der Schere</title>
@@ -69,7 +61,7 @@
       <guid isPermaLink="false">https://www.vaud.ch/de/tourismus/veranstaltungen/einfuhrung-in-das-schneiden-mit-der-schere</guid>
       <description><![CDATA[Einführung in das Schneiden mit der Schere. Morges]]></description>
       <category>Fuehrung</category>
-      <pubDate>Wed, 23 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Vortrag] Die Friedensrichter: Eine Schlüsselinstitution des Waadtländer Justizsystems - am Fr 15.01.2027</title>
@@ -520,38 +512,6 @@
       <pubDate>Thu, 27 Aug 2026 00:02:00 GMT</pubDate>
     </item>
     <item>
-      <title>[Genf] [Ausstellung] Pach’un Q’ijul (Verschlungene Zeiten – Deep Time)</title>
-      <link>https://redcrossmuseum.ch/fr/expositions/angelica-serech-pachun-qijul/</link>
-      <guid isPermaLink="false">https://redcrossmuseum.ch/fr/expositions/angelica-serech-pachun-qijul/</guid>
-      <description><![CDATA[Ausstellung von Angelica Serech im Internationalen Rotkreuz- und Rothalbmond-Museum, Genf.]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Tue, 25 Aug 2026 14:34:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Genf] [Ausstellung] Die Zukunft, was ist das? - bis 10.01.2027</title>
-      <link>https://www.geneve.ch/actualites/exposition-futur-quoi-musee-ethnographie-geneve</link>
-      <guid isPermaLink="false">https://www.geneve.ch/actualites/exposition-futur-quoi-musee-ethnographie-geneve</guid>
-      <description><![CDATA[Eine immersive Ausstellung kreuzt Kulturen und Epochen, um sich die Zukunft vorzustellen. Musée d'ethnographie de Genève, Genf]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Tue, 25 Aug 2026 14:34:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Genf] [Ausstellung] Glas, jenseits der Materie - bis 03.01.2027</title>
-      <link>https://www.geneve.ch/actualites/exposition-verre-dela-matiere-musee-ariana</link>
-      <guid isPermaLink="false">https://www.geneve.ch/actualites/exposition-verre-dela-matiere-musee-ariana</guid>
-      <description><![CDATA[Retrospektive gewidmet 40 Jahren Schaffen des CIRVA Marseille. Musée Ariana, Genf]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Tue, 25 Aug 2026 14:34:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Genf] [Ausstellung] Kälte!</title>
-      <link>https://www.geneve.ch/actualites/exposition-froid-maison-tavel</link>
-      <guid isPermaLink="false">https://www.geneve.ch/actualites/exposition-froid-maison-tavel</guid>
-      <description><![CDATA[Eine Ausstellung widmet sich dem Winter und zeigt die Jahreszeit durch die Blicke von Künstlern. Maison Tavel, Genf]]></description>
-      <category>Ausstellung</category>
-      <pubDate>Tue, 25 Aug 2026 14:34:43 GMT</pubDate>
-    </item>
-    <item>
       <title>[Lausanne] [Führung] Oeffentliche Fuehrung: Lucas Erin. Kulturpreis Manor Waadt 2026</title>
       <link>https://plateforme10.ch/events/visite-commentee-lucas-erin-prix-culturel-manor-vaud-2026/</link>
       <guid isPermaLink="false">https://plateforme10.ch/events/visite-commentee-lucas-erin-prix-culturel-manor-vaud-2026/</guid>
@@ -574,14 +534,6 @@
       <description><![CDATA[Sensorischer Erkundungspfad für die Jüngsten passend zur Sammlung im MCBA, Lausanne.]]></description>
       <category>Fuehrung</category>
       <pubDate>Wed, 10 Jun 2026 00:02:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] [Vortrag] Runde Tischgespräche: Widerstehen!</title>
-      <link>https://plateforme10.ch/events/table-ronde-resister/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/table-ronde-resister/</guid>
-      <description><![CDATA[Diskussionsgespräch über Fotografie als Akt des Protests, mit Hannah Darabi und Einblick in deren Ausstellung. Photo Elysée, Lausanne]]></description>
-      <category>Vortrag</category>
-      <pubDate>Sat, 23 May 2026 00:00:37 GMT</pubDate>
     </item>
   </channel>
 </rss>
