@@ -1,5 +1,5 @@
 === VERANSTALTUNGEN-FEED PROTOKOLL ===
-Start: 24.12.2026, 06:59:45
+Start: 25.12.2026, 06:59:45
 Regeln: max. 120 min ab Morges (Ausnahmen: zürich, zurich, bern), max. 365 Tage Laufzeit
 Bedeutung: bis 30 min -> Rang 3, bis 60 min -> Rang 2, darueber -> Rang 1
 
@@ -27,30 +27,32 @@ Statischer Filter (Keywords):
 - Geloescht [Keyword 'lanterne magique']: 'Cinéma Odéon : La Lanterne magique'
 - Geloescht [Keyword 'boutchous']: 'Cinéma Odéon : Ciné'Boutchous'
 - Geloescht [Keyword 'dauerausstellung']: 'BEWEGUNGEN. NEUE DAUERAUSSTELLUNG'
+- Geloescht [Keyword 'dauerausstellung']: 'Einstein Museum'
 - Geloescht [Keyword 'dauerausstellung']: 'Von Höhenfeuern, Smartphones und Cyborgs'
-- Geloescht [Keyword 'dauerausstellung']: 'Franz Gertsch. Blow-Up (Part II)'
-- Geloescht [Keyword 'dauerausstellung']: 'Lika Nüssli: ›Für die Katz‹'
 - Geloescht [Keyword 'dauerausstellung']: 'Audiowalk durch die Nationalbibliothek: LEISES RUMOREN'
+- Geloescht [Keyword 'dauerausstellung']: 'Moneyverse'
+- Geloescht [Keyword 'dauerausstellung']: 'Lika Nüssli: ›Für die Katz‹'
 - Geloescht [Keyword 'dauerausstellung']: 'Höhepunkte der Sammlung'
-- Geloescht [Keyword 'dauerausstellung']: 'Franz Gertsch. Blow-Up (Part I)'
 - Geloescht [Keyword 'rüttihubelbad']: 'Faszination Resonanz: kleine Impulse – grosse Wirkung'
 
-Aus Cache uebernommen (241):
-- Cache: 'Museumsnacht'
+Aus Cache uebernommen (254):
 - Cache: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne'
 - Cache: 'Philip Guston: Seeking the New'
-- Cache: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend'
-- Cache: 'Aeschlimann Corti-Stipendium'
 - Cache: 'Monica Ursina Jäger: States of Planetary Being'
 - Cache: 'Franz Gertsch: Guadeloupe'
+- Cache: 'Museumsnacht'
+- Cache: 'Aeschlimann Corti-Stipendium'
 - Cache: 'Ursula. Blühendes Gift'
+- Cache: 'Kantonale Bern Jura'
 - Cache: 'SAC-Kunstpreis – Massimiliano Rossetto'
-- Cache: 'Kantonale Bern Jura'
 - Cache: 'Unterwegs Wandern in der Schweiz'
-- Cache: 'Kantonale Bern Jura'
-- Cache: 'Cantonale Berne Jura Die gute Form'
-- Cache: 'Souvenir Selfies, Kitsch und Gipfelsteine'
+- Cache: 'Franz Gertsch. Blow-Up (Part I)'
+- Cache: 'Franz Gertsch: Blow-Up (Part II)'
 - Cache: 'Georges Wenger'
+- Cache: 'Cantonale Berne Jura Die gute Form'
+- Cache: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend'
+- Cache: 'Souvenir Selfies, Kitsch und Gipfelsteine'
+- Cache: 'Kantonale Bern Jura'
 - Cache: 'Zeitheldinnen auf der Spur: Ein Rätselspiel durch den BOGA'
 - Cache: 'Goldrichtig – Ist Goldrecycling die Zukunft?'
 - Cache: 'Macht und Heimat: Föderalismus in der Schweiz und anderswo'
@@ -62,7 +64,10 @@ Aus Cache uebernommen (241):
 - Cache: 'Beat Jost – Schöne neue Welt'
 - Cache: 'Destination: Usakos'
 - Cache: 'Roberto Burle Marx: Moderner Tropismus'
+- Cache: 'Reise in die Freiheit. Capri – Skagen – Monte Verità'
+- Cache: 'Alpensounds: Volksmusik zwischen Erbe und Experiment'
 - Cache: 'Chips'
+- Cache: 'Kunst über Mittag'
 - Cache: 'Future Fashion'
 - Cache: 'Ewiges Weiss: Der Bleistift als globales Objekt und fremde Räume'
 - Cache: 'Engletscherung – Die Vermessung des Eises'
@@ -72,6 +77,7 @@ Aus Cache uebernommen (241):
 - Cache: 'Beat Jost zu Hause'
 - Cache: 'Bar der toten Tiere'
 - Cache: 'Gruener Winterspeck Pflanzliche Oele und Fette'
+- Cache: 'Die Pflanzenwelt von Roberto Burle Marx'
 - Cache: 'Einführung in das Schneiden mit der Schere'
 - Cache: 'Die Friedensrichter: Eine Schlüsselinstitution des Waadtländer Justizsystems'
 - Cache: 'Magie und Design'
@@ -130,6 +136,8 @@ Aus Cache uebernommen (241):
 - Cache: 'Verbindungsworkshop: Öko-Anxietät überwinden und gemeinsam voranschreiten'
 - Cache: 'Repair Café'
 - Cache: 'Improvisationstheater für Kinder'
+- Cache: 'Konzert zur Hommage an Ariel Ramirez'
+- Cache: 'Rock-, Funk-, Soul- und Blues-Coverkonzert'
 - Cache: 'Kino Odéon: Blick auf die Welt – Peru'
 - Cache: 'Was, wenn es die Zeit nicht gäbe?'
 - Cache: 'Die Witwe'
@@ -170,6 +178,9 @@ Aus Cache uebernommen (241):
 - Cache: 'Jam Session in der Easy Rider Bar'
 - Cache: 'Projections XXL – Photo Elysée × ECAL'
 - Cache: 'Krippen aus aller Welt in der Sammlung Würth'
+- Cache: 'Wie man lebenswerte Städte gestaltet?'
+- Cache: 'Kino Odéon: Kurs auf die Welt - Thailand'
+- Cache: 'Dominik Zietlow. Nur die Berge begegnen sich nie'
 - Cache: 'Vernissage des partizipativen Wandbildes des Espace Couvaloup'
 - Cache: 'Theaterschaffende am Théâtre de Beausobre: Das Theatererlebnis'
 - Cache: 'Halloween-Fest'
@@ -205,6 +216,11 @@ Aus Cache uebernommen (241):
 - Cache: 'Kino Odéon: Filmgespräch "Ach wie nah ist das Glück!" mit dem Regisseur und Jean-Luc Bideau'
 - Cache: 'Öffentlicher Vortrag – Ihre Muskeln, Ihre Energie'
 - Cache: 'Begegnung – Ella Maillart. Gezeichnete Geschichte'
+- Cache: 'Ein Abend mit Elton'
+- Cache: 'Rund um die Haikus'
+- Cache: 'Ländliche Architektur übersetzen'
+- Cache: 'Toxic Rock'
+- Cache: 'Grosser Herbstmarkt'
 - Cache: 'Kurzfilmnacht'
 - Cache: 'Stand Morges Région Tourisme am Herbst-Grossmarkt'
 - Cache: 'Partizipatives Malatelier'
@@ -267,9 +283,6 @@ Aus Cache uebernommen (241):
 - Cache: 'Hörsitzung: Ted Joans & New Black Poetry'
 - Cache: 'Été culturel du Château de Morges : Infiltration - performance de danse contemporaine'
 - Cache: 'Été culturel du Château de Morges : L'Harmonie Morgienne'
-- Cache: 'Workshop für Erwachsene – Ted Joans'
-- Cache: 'Filmvorführung im Cinématographe – Ted Joans. Black Flower'
-- Cache: 'Forschungs- und Kreativwerkstatt – Ted Joans'
 - Cache: 'Atelier 0-100 Jahre – Surreale Masken'
 - Cache: 'Atelier 0-100 Jahre – Frottage-Geschenk'
 - Cache: 'Führung – Ted Joans. Black Flower'
@@ -279,19 +292,21 @@ Aus Cache uebernommen (241):
 - Cache: 'Fuehrung fuer Kleinkinder: Es war ein kleines Schiff'
 
 KI-Filter / Cache-Loeschungen (155):
-- Geloescht [Cache: Dauerausstellung]: 'Macherinnen Frauengeschichte aus Burgdorf und dem Emmental'
 - Geloescht [Cache: Dauerausstellung]: 'Anno 1811 - Die Anfänge der Blasmusik in der Schweiz'
-- Geloescht [Cache: Dauerausstellung]: 'Out of the box'
-- Geloescht [Cache: Dauerausstellung]: 'Die Wunderkammern'
-- Geloescht [Cache: Dauerausstellung]: 'Mensch, Erde! – Das Klima im Wandel'
 - Geloescht [Cache: Dauerausstellung]: 'Stress. Eine Ausstellung, die Mut macht'
+- Geloescht [Cache: Dauerausstellung]: 'Mensch, Erde! – Das Klima im Wandel'
+- Geloescht [Cache: Dauerausstellung]: 'Die Wunderkammern'
 - Geloescht [Cache: Dauerausstellung]: 'Wunderkammer Die Schausammlung'
+- Geloescht [Cache: Dauerausstellung]: 'Out of the box'
+- Geloescht [Cache: Dauerausstellung]: 'Macherinnen Frauengeschichte aus Burgdorf und dem Emmental'
 - Geloescht [Cache: Dauerausstellung]: 'Freiheit! Eine musikalische Annäherung'
 - Geloescht [Cache: Duplikat]: 'Ciao Schultrauma'
 - Geloescht [Cache: Ort unbekannt]: 'Atelier de découpage aux ciseaux (3h)'
 - Geloescht [Cache: Ort unbekannt]: 'Einführung in die Klöppelspitze'
 - Geloescht [Cache: Ort unbekannt]: 'Vorführungen von Klöppelspitzen'
 - Geloescht [Cache: Ort unbekannt]: 'Aktivitäten auf dem Bauernhof, mit der Familie'
+- Geloescht [Cache: Ort unbekannt]: 'Sonntags-Training'
+- Geloescht [Cache: Ort unbekannt]: 'Grand concours de dégustation au grand caveau du Château de Nyon'
 - Geloescht [Cache: Dauerausstellung]: 'Collection'
 - Geloescht [Cache: Dauerausstellung]: 'Die Sammlung'
 - Geloescht [Cache: Dauerausstellung]: 'Mit fliegendem Teppich durch die Geschichte'
@@ -325,8 +340,15 @@ KI-Filter / Cache-Loeschungen (155):
 - Geloescht [Cache: Ort unbekannt]: 'UB40 – You're Still The One'
 - Geloescht [Cache: Ort unbekannt]: 'Vincent Delerm – Demain je tombe amoureux (Bande Originale du film)'
 - Geloescht [Cache: Ort unbekannt]: 'Peter Gabriel – Yes, It Will Go (Bright-Side Mix)'
+- Geloescht [Cache: Kein Veranstaltungsort in der Schweiz]: 'Bryan Adams – Merry Xmas Everybody'
 - Geloescht [Cache: Datum in der Vergangenheit]: 'Théâtre de Beausobre : Secret(s) médical'
 - Geloescht [Cache: Ort unbekannt]: 'Tears For Fears – Famous Last Words'
+- Geloescht [Cache: Kein Veranstaltungsort in der Schweiz]: 'Elton John – Rock Of The Westies (50th Anniversary Edition)'
+- Geloescht [Cache: Kein Veranstaltungsort in der Schweiz]: 'Billy Joel – Summer, Highland Falls (Alternate acoustic version)'
+- Geloescht [Cache: Kein Veranstaltungsort in der Schweiz]: 'R.E.M. – Reveal (25th Anniversary Edition)'
+- Geloescht [Cache: Ort unbekannt]: 'Roxette – Pearls Of Passion (40th Anniversary Edition)'
+- Geloescht [Cache: Ort unbekannt]: 'Creed – Weathered (Deluxe Edition / Remastered 2026)'
+- Geloescht [Cache: Ort unbekannt]: 'Stereophonics – Tune! Ultimate Collection 96 - 26'
 - Geloescht [Cache: Keine Veranstaltung in der Schweiz]: 'Kula Shaker – Shower Your Love / Drop In The Sea (Reinkarnate)'
 - Geloescht [Cache: Ort unbekannt]: 'Erika Billeter'
 - Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Atelier d'informatique intergénérationnel pour les seniors'
@@ -425,30 +447,21 @@ KI-Filter / Cache-Loeschungen (155):
 - Geloescht [Cache: Ort unbekannt]: 'Les expositions à voir en ce moment à Genève'
 - Geloescht [Cache: Ort unbekannt]: 'Repair Café Morges'
 - Geloescht [Cache: Duplikat]: 'Visite avec le commissaire – Ted Joans. Black Flower'
-- Geloescht [Ort unbekannt]: 'Sonntags-Training' [Feed: Vaud.de Morges]
-- Geloescht [Ort unbekannt]: 'Grand concours de dégustation au grand caveau du Château de Nyon' [Feed: Vaud.de Morges]
-- Geloescht [Kein Veranstaltungsort in der Schweiz]: 'Bryan Adams – Merry Xmas Everybody' [Feed: Lieblingsbands Neuerscheinungen]
-- Geloescht [Kein Veranstaltungsort in der Schweiz]: 'Elton John – Rock Of The Westies (50th Anniversary Edition)' [Feed: Lieblingsbands Neuerscheinungen]
-- Geloescht [Kein Veranstaltungsort in der Schweiz]: 'Billy Joel – Summer, Highland Falls (Alternate acoustic version)' [Feed: Lieblingsbands Neuerscheinungen]
-- Geloescht [Kein Veranstaltungsort in der Schweiz]: 'R.E.M. – Reveal (25th Anniversary Edition)' [Feed: Lieblingsbands Neuerscheinungen]
-- Geloescht [Ort unbekannt]: 'Roxette – Pearls Of Passion (40th Anniversary Edition)' [Feed: Lieblingsbands Neuerscheinungen]
-- Geloescht [Ort unbekannt]: 'Creed – Weathered (Deluxe Edition / Remastered 2026)' [Feed: Lieblingsbands Neuerscheinungen]
-- Geloescht [Ort unbekannt]: 'Stereophonics – Tune! Ultimate Collection 96 - 26' [Feed: Lieblingsbands Neuerscheinungen]
 
 Regelfilter Datum/Entfernung/Dauerausstellung (189):
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Museumsnacht' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 25.09.2027 an]: 'Philip Guston: Seeking the New' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend' [Feed: Museen Bern]
-- Geloescht [Faengt erst am 02.07.2027 an]: 'Aeschlimann Corti-Stipendium' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 13.03.2027 an]: 'Monica Ursina Jäger: States of Planetary Being' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Franz Gertsch: Guadeloupe' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Museumsnacht' [Feed: Museen Bern]
+- Geloescht [Faengt erst am 02.07.2027 an]: 'Aeschlimann Corti-Stipendium' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 05.03.2027 an]: 'Ursula. Blühendes Gift' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 13.03.2027 an]: 'SAC-Kunstpreis – Massimiliano Rossetto' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Unterwegs Wandern in der Schweiz' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Cantonale Berne Jura Die gute Form' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Souvenir Selfies, Kitsch und Gipfelsteine' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Georges Wenger' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Cantonale Berne Jura Die gute Form' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Souvenir Selfies, Kitsch und Gipfelsteine' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Zeitheldinnen auf der Spur: Ein Rätselspiel durch den BOGA' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Goldrichtig – Ist Goldrecycling die Zukunft?' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Macht und Heimat: Föderalismus in der Schweiz und anderswo' [Feed: Museen Bern]
@@ -631,12 +644,15 @@ Ohne KI-Daten uebernommen (0):
 
 Finale Liste (66 Eintraege):
 - [Museen Bern] [Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027
+- [Museen Bern] [Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027
+- [Museen Bern] [Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027
 - [Museen Bern] [Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027
 - [Museen Bern] [Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027
 - [Museen Bern] [Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027
 - [Museen Bern] [Bern] [Führung] Kunst über Mittag
 - [Museen Bern] [Thun] [Ausstellung] Alle Jahre wieder. 78 Jahre jurieren, ausstellen und sammeln - bis 21.02.2027
 - [Vaud.de Morges] [Morges] [Führung] Einführung in das Schneiden mit der Schere
+- [Morges Agenda] [Morges] [Sport] Eispokal - am Sa 16.01.2027
 - [Morges Agenda] [Morges] [Vortrag] Die Friedensrichter: Eine Schlüsselinstitution des Waadtländer Justizsystems - am Fr 15.01.2027
 - [Platform 10 Expositions] [Lausanne] [Ausstellung] Magie und Design
 - [Platform 10 Expositions] [Lausanne] [Ausstellung] Ted Joans
@@ -687,9 +703,6 @@ Finale Liste (66 Eintraege):
 - [Platform 10 Agenda] [Lausanne] [Führung] Oeffentliche Fuehrung: Blanc-Gatti. Der Maler der Klaenge
 - [Platform 10 Agenda] [Lausanne] [Lesung] Gedichtlesung von Ted Joans durch Jake Lamar
 - [Platform 10 Agenda] [Lausanne] Hörsitzung: Ted Joans & New Black Poetry
-- [Platform 10 Agenda] [Lausanne] Workshop für Erwachsene – Ted Joans
-- [Platform 10 Agenda] [Lausanne] [Kino] Filmvorführung im Cinématographe – Ted Joans. Black Flower
-- [Platform 10 Agenda] [Lausanne] Forschungs- und Kreativwerkstatt – Ted Joans
 - [Platform 10 Agenda] [Lausanne] [Familie] Atelier 0-100 Jahre – Surreale Masken
 - [Platform 10 Agenda] [Lausanne] [Familie] Atelier 0-100 Jahre – Frottage-Geschenk
 - [Platform 10 Agenda] [Lausanne] [Führung] Oeffentliche Fuehrung: Ted Joans. Black Flower
