@@ -5,7 +5,7 @@
     <link>https://obitusde.github.io/schweiz/veranstaltungen.xml</link>
     <description>KI-gefilterter Veranstaltungsfeed</description>
     <language>de</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:59:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:59:45 GMT</lastBuildDate>
     <ttl>360</ttl>
     <item>
       <title>[Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027</title>
@@ -13,7 +13,23 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/cantonale-berne-jura-2026-27</guid>
       <description><![CDATA[Jury-Ausstellung Cantonale Berne Jura 2026/27 im Kunstmuseum Thun.]]></description>
       <category>Ausstellung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 17.01.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-i</guid>
+      <description><![CDATA[Franz Gertsch. Blow-Up (Part I). Kunstmuseum Bern, Bern.]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027</title>
+      <link>https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</link>
+      <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/franz-gertsch-blow-up-part-ii</guid>
+      <description><![CDATA[Werkschau mit grossformatigen Holz schnitten und Gemälden. Museum Franz Gertsch, Burgdorf]]></description>
+      <category>Ausstellung</category>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Fokus. Florence Henri - bis 10.01.2027</title>
@@ -21,7 +37,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/fokus-florence-henri-1893-1982</guid>
       <description><![CDATA[Fokus auf das Werk von Florence Henri (1893–1982). Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027</title>
@@ -29,7 +45,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/roberto-burle-marx-modernismo-tropical</guid>
       <description><![CDATA[Hommage an den brasilianischen Landschaftsarchitekten und Künstler. Zentrum Paul Klee, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Ausstellung] Reise in die Freiheit. Capri – Skagen – Monte Verità - bis 31.01.2027</title>
@@ -37,7 +53,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/reise-in-die-freiheit-capri-skagen-monte-verita</guid>
       <description><![CDATA[Grosse Sonderausstellung zu Sehnsuchtsorten in der Kunst. Kunstmuseum Bern, Bern]]></description>
       <category>Ausstellung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Bern] [Führung] Kunst über Mittag</title>
@@ -45,7 +61,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/kunst-ueber-mittag</guid>
       <description><![CDATA[Werkgespräch in der Mittagspause. Kunstmuseum Bern, Bern]]></description>
       <category>Fuehrung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Thun] [Ausstellung] Alle Jahre wieder. 78 Jahre jurieren, ausstellen und sammeln - bis 21.02.2027</title>
@@ -53,7 +69,7 @@
       <guid isPermaLink="false">https://www.museen-bern.ch/de/ausstellungen/event-details/alle-jahre-wieder-78-jahre-jurieren-ausstellen-und-sammeln</guid>
       <description><![CDATA[Die besten Schweizer Pressezeichnungen des Jahres. Kunstmuseum Thun, Thun]]></description>
       <category>Ausstellung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Führung] Einführung in das Schneiden mit der Schere</title>
@@ -61,7 +77,15 @@
       <guid isPermaLink="false">https://www.vaud.ch/de/tourismus/veranstaltungen/einfuhrung-in-das-schneiden-mit-der-schere</guid>
       <description><![CDATA[Einführung in das Schneiden mit der Schere. Morges]]></description>
       <category>Fuehrung</category>
-      <pubDate>Thu, 24 Dec 2026 05:59:45 GMT</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:59:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>[Morges] [Sport] Eispokal - am Sa 16.01.2027</title>
+      <link>https://www.morges.ch/agenda/coupe-des-glaces-214233</link>
+      <guid isPermaLink="false">https://www.morges.ch/agenda/coupe-des-glaces-214233</guid>
+      <description><![CDATA[Eissport-Veranstaltung im Rahmen des Winterprogramms, Morges.]]></description>
+      <category>Sport</category>
+      <pubDate>Fri, 25 Dec 2026 03:03:01 GMT</pubDate>
     </item>
     <item>
       <title>[Morges] [Vortrag] Die Friedensrichter: Eine Schlüsselinstitution des Waadtländer Justizsystems - am Fr 15.01.2027</title>
@@ -462,30 +486,6 @@
       <description><![CDATA[Eine Hörsitzung erkundet den Dialog zwischen der Poesie von Ted Joans und dem Jazz. Plateforme 10, Lausanne]]></description>
       <category>Sonstiges</category>
       <pubDate>Fri, 28 Aug 2026 00:00:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] Workshop für Erwachsene – Ted Joans</title>
-      <link>https://plateforme10.ch/events/atelier-pour-adultes-ted-joans-black-flower/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/atelier-pour-adultes-ted-joans-black-flower/</guid>
-      <description><![CDATA[Kreativer Schreibworkshop inspiriert von Ted Joans, gefolgt von einer Lesung mit Jake Lamar. Plateforme 10, Lausanne]]></description>
-      <category>Sonstiges</category>
-      <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] [Kino] Filmvorführung im Cinématographe – Ted Joans. Black Flower</title>
-      <link>https://plateforme10.ch/events/projection-au-cinematographe-ted-joans-black-flower/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/projection-au-cinematographe-ted-joans-black-flower/</guid>
-      <description><![CDATA[Projektion des Films über Jazz und Politik während des Kalten Krieges im Rahmen des Festivals Jazz Onze +. Lausanne]]></description>
-      <category>Kino</category>
-      <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
-    </item>
-    <item>
-      <title>[Lausanne] Forschungs- und Kreativwerkstatt – Ted Joans</title>
-      <link>https://plateforme10.ch/events/atelier-de-recherche-creation-ted-joans-black-flower/</link>
-      <guid isPermaLink="false">https://plateforme10.ch/events/atelier-de-recherche-creation-ted-joans-black-flower/</guid>
-      <description><![CDATA[Workshop zu schwarzen Erfahrungen und Widerstandsstrategien, begleitet von Forscherinnen der Universität Lausanne. Lausanne]]></description>
-      <category>Sonstiges</category>
-      <pubDate>Thu, 27 Aug 2026 00:02:04 GMT</pubDate>
     </item>
     <item>
       <title>[Lausanne] [Familie] Atelier 0-100 Jahre – Surreale Masken</title>
