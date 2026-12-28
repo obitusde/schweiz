@@ -1,5 +1,5 @@
 === VERANSTALTUNGEN-FEED PROTOKOLL ===
-Start: 27.12.2026, 06:59:45
+Start: 28.12.2026, 06:59:45
 Regeln: max. 120 min ab Morges (Ausnahmen: zürich, zurich, bern), max. 365 Tage Laufzeit
 Bedeutung: bis 30 min -> Rang 3, bis 60 min -> Rang 2, darueber -> Rang 1
 
@@ -27,35 +27,37 @@ Statischer Filter (Keywords):
 - Geloescht [Keyword 'lanterne magique']: 'Cinéma Odéon : La Lanterne magique'
 - Geloescht [Keyword 'boutchous']: 'Cinéma Odéon : Ciné'Boutchous'
 - Geloescht [Keyword 'dauerausstellung']: 'BEWEGUNGEN. NEUE DAUERAUSSTELLUNG'
-- Geloescht [Keyword 'dauerausstellung']: 'Einstein Museum'
-- Geloescht [Keyword 'dauerausstellung']: 'Die gute Form'
-- Geloescht [Keyword 'dauerausstellung']: 'Lika Nüssli: ›Für die Katz‹'
-- Geloescht [Keyword 'dauerausstellung']: 'Mensch, Erde! – Das Klima im Wandel'
-- Geloescht [Keyword 'dauerausstellung']: 'Höhepunkte der Sammlung'
-- Geloescht [Keyword 'dauerausstellung']: 'Die Wunderkammern'
 - Geloescht [Keyword 'dauerausstellung']: 'Moneyverse Ausstellung'
 - Geloescht [Keyword 'dauerausstellung']: 'Von Höhenfeuern, Smartphones und Cyborgs'
-- Geloescht [Keyword 'dauerausstellung']: 'Cantonale Berne Jura 2026/2027'
+- Geloescht [Keyword 'dauerausstellung']: 'Mensch, Erde! – Das Klima im Wandel'
+- Geloescht [Keyword 'dauerausstellung']: 'Höhepunkte der Sammlung'
+- Geloescht [Keyword 'dauerausstellung']: 'Unterwegs'
+- Geloescht [Keyword 'dauerausstellung']: 'Macherinnen'
 - Geloescht [Keyword 'dauerausstellung']: 'Audiowalk durch die Nationalbibliothek: LEISES RUMOREN'
-- Geloescht [Keyword 'dauerausstellung']: 'Ursula. Blühendes Gift'
+- Geloescht [Keyword 'dauerausstellung']: 'Einstein Museum'
+- Geloescht [Keyword 'dauerausstellung']: 'Philip Guston. Seeking the New'
+- Geloescht [Keyword 'dauerausstellung']: 'Lika Nüssli: ›Für die Katz‹'
 - Geloescht [Keyword 'rüttihubelbad']: 'Faszination Resonanz: kleine Impulse – grosse Wirkung'
 
-Aus Cache uebernommen (241):
-- Cache: 'Museumsnacht'
-- Cache: 'Stress. Eine Ausstellung, die Mut macht'
-- Cache: 'Aeschlimann Corti-Stipendium'
-- Cache: 'Kantonale Bern Jura'
-- Cache: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend'
+Aus Cache uebernommen (239):
 - Cache: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne'
+- Cache: 'Andenken'
+- Cache: 'Stress. Eine Ausstellung, die Mut macht'
+- Cache: 'Cantonale Berne Jura Die gute Form'
 - Cache: 'Franz Gertsch. Blow-Up (Part I)'
-- Cache: 'Franz Gertsch: Blow-Up (Part II)'
-- Cache: 'SAC-Kunstpreis – Massimiliano Rossetto'
+- Cache: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend'
 - Cache: 'Georges Wenger'
-- Cache: 'Philip Guston: Seeking the New'
+- Cache: 'Aeschlimann Corti-Stipendium'
+- Cache: 'Franz Gertsch: Blow-Up (Part II)'
+- Cache: 'Kantonale Bern Jura'
 - Cache: 'Monica Ursina Jäger: States of Planetary Being'
-- Cache: 'Franz Gertsch: Guadeloupe'
-- Cache: 'Unterwegs Wandern in der Schweiz'
 - Cache: 'Aus den Archivschachteln'
+- Cache: 'Kantonale Bern Jura'
+- Cache: 'Franz Gertsch: Guadeloupe'
+- Cache: 'Ursula. Blühendes Gift'
+- Cache: 'Museumsnacht'
+- Cache: 'SAC-Kunstpreis – Massimiliano Rossetto'
+- Cache: 'Zeitheldinnen auf der Spur'
 - Cache: 'Macht und Heimat: Föderalismus in der Schweiz und anderswo'
 - Cache: 'Murten, ausgeschlachtet - Ein Sieg wird in Szene gesetzt'
 - Cache: 'Hefte, die die Schweizer Jugend prägen'
@@ -133,7 +135,6 @@ Aus Cache uebernommen (241):
 - Cache: 'Konzert – Les Inouïes de l’HEMU'
 - Cache: 'Die Inouïes der HEMU'
 - Cache: '10 Jahre, ist das viel oder wenig?'
-- Cache: 'Verbindungsworkshop: Öko-Anxietät überwinden und gemeinsam voranschreiten'
 - Cache: 'Repair Café'
 - Cache: 'Improvisationstheater für Kinder'
 - Cache: 'Konzert zur Hommage an Ariel Ramirez'
@@ -273,10 +274,6 @@ Aus Cache uebernommen (241):
 - Cache: 'Oeffentliche Fuehrung: Blanc-Gatti. Der Maler der Klaenge'
 - Cache: 'Konferenz – Alfredo Jaar'
 - Cache: 'Welcome back – Die Sammlung kehrt zurück'
-- Cache: 'Grafische Nocturnes'
-- Cache: 'Generationenübergreifender Workshop'
-- Cache: 'Das Buch an den Kais'
-- Cache: 'Innerfall - Rockkonzert'
 - Cache: 'Führung – Ted Joans. Black Flower'
 - Cache: 'Oeffentliche Fuehrung: Ted Joans. Black Flower'
 - Cache: 'Oeffentliche Fuehrung: Lucas Erin. Kulturpreis Manor Waadt 2026'
@@ -284,8 +281,9 @@ Aus Cache uebernommen (241):
 - Cache: 'Fuehrung fuer Kleinkinder: Es war ein kleines Schiff'
 
 KI-Filter / Cache-Loeschungen (152):
-- Geloescht [Cache: Dauerausstellung]: 'Anno 1811 - Die Anfänge der Blasmusik in der Schweiz'
 - Geloescht [Cache: Dauerausstellung]: 'Wunderkammer Die Schausammlung'
+- Geloescht [Cache: Dauerausstellung]: 'Anno 1811 - Die Anfänge der Blasmusik in der Schweiz'
+- Geloescht [Cache: Dauerausstellung]: 'Die Wunderkammern Staunen und Entdecken'
 - Geloescht [Cache: Dauerausstellung]: 'Freiheit! Eine musikalische Annäherung'
 - Geloescht [Cache: Dauerausstellung]: '«Goldrichtig – Ist Goldrecycling die Zukunft?»'
 - Geloescht [Cache: Dauerausstellung]: 'Streifzug durch die Schulgeschichte: 80’000 Dinge, die Schule mach(t)en'
@@ -327,7 +325,6 @@ KI-Filter / Cache-Loeschungen (152):
 - Geloescht [Cache: Duplikat]: 'Kante – OUT OF MY MIND'
 - Geloescht [Cache: Duplikat]: 'Katy Perry – Cozy Little Christmas: Unwrapped'
 - Geloescht [Cache: Ort unbekannt]: 'The Rolling Stones – Foreign Tongues, Loose Lips'
-- Geloescht [Cache: Ort unbekannt]: 'UB40 – You're Still The One'
 - Geloescht [Cache: Ort unbekannt]: 'Vincent Delerm – Demain je tombe amoureux (Bande Originale du film)'
 - Geloescht [Cache: Ort unbekannt]: 'Peter Gabriel – Yes, It Will Go (Bright-Side Mix)'
 - Geloescht [Cache: Kein Veranstaltungsort in der Schweiz]: 'Bryan Adams – Merry Xmas Everybody'
@@ -342,7 +339,6 @@ KI-Filter / Cache-Loeschungen (152):
 - Geloescht [Cache: Keine Live-Veranstaltung in der Schweiz]: 'Kula Shaker – Shower Your Love / Drop In The Sea (Reinkarnate)'
 - Geloescht [Cache: Ort unbekannt]: 'Erika Billeter'
 - Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Atelier d'informatique intergénérationnel pour les seniors'
-- Geloescht [Cache: Ort unbekannt]: 'Travis – Burn This Shit Down (from GTAVI: The Album)'
 - Geloescht [Cache: Ort unbekannt]: 'Théâtre de Beausobre : Un bateau'
 - Geloescht [Cache: Ort unbekannt]: 'Within Temptation – Through Fire & Ashes'
 - Geloescht [Cache: Vergangenes Datum]: 'Récital de piano - David Irimescu'
@@ -435,22 +431,23 @@ KI-Filter / Cache-Loeschungen (152):
 - Geloescht [Cache: Ort unbekannt]: 'Comptines et histoires pour enfants en portugais'
 - Geloescht [Cache: Events ausschließlich für Senioren oder Frauen]: 'Atelier – Wikipédia avec les sans pagEs'
 - Geloescht [Cache: Duplikat]: 'Visite avec le commissaire – Ted Joans. Black Flower'
-- Geloescht [Events ausschließlich für Senioren oder Frauen]: 'Macherinnen' [Feed: Museen Bern]
+- Geloescht [Ort unbekannt]: 'UB40 – You're Still The One' [Feed: Lieblingsbands Neuerscheinungen]
+- Geloescht [Ort unbekannt]: 'Travis – Burn This Shit Down (from GTAVI: The Album)' [Feed: Lieblingsbands Neuerscheinungen]
 
-Regelfilter Datum/Entfernung/Dauerausstellung (183):
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Museumsnacht' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Stress. Eine Ausstellung, die Mut macht' [Feed: Museen Bern]
-- Geloescht [Faengt erst am 02.07.2027 an]: 'Aeschlimann Corti-Stipendium' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Andenken' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend' [Feed: Museen Bern]
+Regelfilter Datum/Entfernung/Dauerausstellung (180):
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Literarische Soirée: Aglaja Veteranyi auf der Bühne' [Feed: Museen Bern]
-- Geloescht [Faengt erst am 13.03.2027 an]: 'SAC-Kunstpreis – Massimiliano Rossetto' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Andenken' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Stress. Eine Ausstellung, die Mut macht' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Cantonale Berne Jura Die gute Form' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Chantal Joffe & Ishbel Myerscough. My Brilliant Friend' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Georges Wenger' [Feed: Museen Bern]
-- Geloescht [Faengt erst am 25.09.2027 an]: 'Philip Guston: Seeking the New' [Feed: Museen Bern]
+- Geloescht [Faengt erst am 02.07.2027 an]: 'Aeschlimann Corti-Stipendium' [Feed: Museen Bern]
 - Geloescht [Faengt erst am 13.03.2027 an]: 'Monica Ursina Jäger: States of Planetary Being' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Franz Gertsch: Guadeloupe' [Feed: Museen Bern]
-- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Unterwegs Wandern in der Schweiz' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Aus den Archivschachteln' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 95 min Anreise zaehlt nur Rang 1]: 'Franz Gertsch: Guadeloupe' [Feed: Museen Bern]
+- Geloescht [Faengt erst am 05.03.2027 an]: 'Ursula. Blühendes Gift' [Feed: Museen Bern]
+- Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Museumsnacht' [Feed: Museen Bern]
+- Geloescht [Faengt erst am 13.03.2027 an]: 'SAC-Kunstpreis – Massimiliano Rossetto' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Zeitheldinnen auf der Spur' [Feed: Museen Bern]
 - Geloescht [Rang 2, bei 80 min Anreise zaehlt nur Rang 1]: 'Macht und Heimat: Föderalismus in der Schweiz und anderswo' [Feed: Museen Bern]
 - Geloescht [Rang 3, bei 80 min Anreise zaehlt nur Rang 1]: 'Hefte, die die Schweizer Jugend prägen' [Feed: Museen Bern]
@@ -501,7 +498,7 @@ Regelfilter Datum/Entfernung/Dauerausstellung (183):
 - Geloescht [Vorbei seit 29.11.]: 'Adventskonzert der Ahrend-Orgeln' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 29.11.]: 'Konzert für junges Publikum: Gugus wartet auf den Winter' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 29.11.]: 'Alain Roche im Théâtre de Beausobre' [Feed: Morges Agenda]
-- Geloescht [Vorbei seit 29.11.]: 'Verbindungsworkshop: Öko-Anxietät überwinden und gemeinsam voranschreiten' [Feed: Morges Agenda]
+- Geloescht [Vorbei seit 29.11.]: 'Workshop zur Verbindung: Um unsere Eco-Anxiety zu ueberwinden und gemeinsam voranzukommen' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 28.11.]: 'Repair Café' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 28.11.]: 'Improvisationstheater für Kinder' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 27.11.]: 'Konzert zur Hommage an Ariel Ramirez' [Feed: Morges Agenda]
@@ -613,11 +610,8 @@ Regelfilter Datum/Entfernung/Dauerausstellung (183):
 - Geloescht [Vorbei seit 09.09.]: 'Koverdose – Rockkonzert' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 06.12.]: 'Konferenz – Alfredo Jaar' [Feed: Platform 10 Agenda]
 - Geloescht [Zu weit weg: Baden ~130 min ab Morges]: 'Welcome back – Die Sammlung kehrt zurück' [Feed: museum.ch Ausstellungen]
-- Geloescht [Vorbei seit 03.09.]: 'Grafische Nocturnes' [Feed: Morges Agenda]
-- Geloescht [Vorbei seit 04.09.]: 'Generationenübergreifender Workshop' [Feed: Morges Agenda]
-- Geloescht [Vorbei seit 06.09.]: 'Das Buch an den Kais' [Feed: Morges Agenda]
-- Geloescht [Vorbei seit 05.09.]: 'Innerfall - Rockkonzert' [Feed: Morges Agenda]
 - Geloescht [Vorbei seit 30.11.]: 'Führung – Ted Joans. Black Flower' [Feed: Platform 10 Agenda]
+- Geloescht [Dublette von 'Kantonale Bern Jura']: 'Kantonale Bern Jura' [Feed: Museen Bern]
 - Geloescht [Dublette von 'Konzert – Les Inouïes de l’HEMU']: 'Konzert – Les Inouïes de l’HEMU' [Feed: Platform 10 Agenda]
 - Geloescht [Dublette von 'Konzert – Les Inouïes de l’HEMU']: 'Die Inouïes der HEMU' [Feed: Platform 10 Agenda]
 - Geloescht [Dublette von 'Immersiver Parcours: Wenn die Magie schiefgeht']: 'Kurzführung – Magie und Design' [Feed: Platform 10 Agenda]
@@ -626,9 +620,9 @@ Ohne KI-Daten uebernommen (0):
 - Keine.
 
 Finale Liste (60 Eintraege):
-- [Museen Bern] [Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027
 - [Museen Bern] [Bern] [Ausstellung] Franz Gertsch. Blow-Up (Part I) - bis 28.02.2027
 - [Museen Bern] [Burgdorf BE] [Ausstellung] Franz Gertsch: Blow-Up (Part II) - bis 28.02.2027
+- [Museen Bern] [Thun] [Ausstellung] Kantonale Bern Jura - bis 21.02.2027
 - [Museen Bern] [Bern] [Ausstellung] Murten, ausgeschlachtet - Ein Sieg wird in Szene gesetzt - bis 04.07.2027
 - [Museen Bern] [Bern] [Ausstellung] Fokus: Florence Henri - bis 10.01.2027
 - [Museen Bern] [Bern] [Ausstellung] Roberto Burle Marx: Moderner Tropismus - bis 07.02.2027
